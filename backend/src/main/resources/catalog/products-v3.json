@@ -1,0 +1,6145 @@
+{
+  "version": 3,
+  "requiredProfileFields": [
+    "brand",
+    "purchaseSource",
+    "purchasePrice",
+    "purchaseCurrency"
+  ],
+  "specificationValueSchema": {
+    "type": "string",
+    "maxLength": 240
+  },
+  "fallbackImage": "/catalog/other/custom.svg",
+  "specifications": {
+    "abs": {
+      "label": "ABS",
+      "type": "boolean"
+    },
+    "adjustable_armrests": {
+      "label": "Adjustable armrests",
+      "type": "boolean"
+    },
+    "air_throw_ft": {
+      "label": "Air throw",
+      "type": "number",
+      "unit": "ft"
+    },
+    "anc": {
+      "label": "Active noise cancellation",
+      "type": "boolean"
+    },
+    "aperture_mm": {
+      "label": "Aperture",
+      "type": "number",
+      "unit": "mm"
+    },
+    "assistant": {
+      "label": "Assistant",
+      "type": "text"
+    },
+    "attachments": {
+      "label": "Attachments",
+      "type": "text"
+    },
+    "auto_clean": {
+      "label": "Auto clean",
+      "type": "boolean"
+    },
+    "auto_cook_menus": {
+      "label": "Auto cook menus",
+      "type": "text"
+    },
+    "auto_ignition": {
+      "label": "Auto ignition",
+      "type": "boolean"
+    },
+    "automation": {
+      "label": "Automation",
+      "type": "choice",
+      "values": [
+        "Fully automatic",
+        "Semi-automatic"
+      ]
+    },
+    "backup_min": {
+      "label": "Backup",
+      "type": "number",
+      "unit": "minutes"
+    },
+    "bands": {
+      "label": "Bands",
+      "type": "text"
+    },
+    "battery_ah": {
+      "label": "Battery",
+      "type": "number",
+      "unit": "Ah"
+    },
+    "battery_count": {
+      "label": "Battery count",
+      "type": "text"
+    },
+    "battery_kwh": {
+      "label": "Battery",
+      "type": "number",
+      "unit": "kWh"
+    },
+    "battery_life_days": {
+      "label": "Battery life",
+      "type": "number",
+      "unit": "days"
+    },
+    "battery_life_h": {
+      "label": "Battery life",
+      "type": "number",
+      "unit": "hours"
+    },
+    "battery_life_min": {
+      "label": "Battery life",
+      "type": "number",
+      "unit": "minutes"
+    },
+    "battery_mah": {
+      "label": "Battery capacity",
+      "type": "number",
+      "unit": "mAh"
+    },
+    "battery_type": {
+      "label": "Battery type",
+      "type": "text"
+    },
+    "battery_wh": {
+      "label": "Battery",
+      "type": "number",
+      "unit": "Wh"
+    },
+    "blade_type": {
+      "label": "Blade type",
+      "type": "text"
+    },
+    "bluetooth_version": {
+      "label": "Bluetooth version",
+      "type": "text"
+    },
+    "body_material": {
+      "label": "Body material",
+      "type": "text"
+    },
+    "body_type": {
+      "label": "Body type",
+      "type": "text"
+    },
+    "brightness_lumens": {
+      "label": "Brightness",
+      "type": "number",
+      "unit": "lumens"
+    },
+    "burners": {
+      "label": "Burners",
+      "type": "text"
+    },
+    "cadr_m3h": {
+      "label": "CADR",
+      "type": "number",
+      "unit": "m³/h"
+    },
+    "cameras": {
+      "label": "Cameras",
+      "type": "text"
+    },
+    "capacity_ah": {
+      "label": "Capacity",
+      "type": "number",
+      "unit": "Ah"
+    },
+    "capacity_cups": {
+      "label": "Capacity cups",
+      "type": "text"
+    },
+    "capacity_gb": {
+      "label": "Capacity",
+      "type": "number",
+      "unit": "GB"
+    },
+    "capacity_kg": {
+      "label": "Capacity",
+      "type": "number",
+      "unit": "kg"
+    },
+    "capacity_kva": {
+      "label": "Capacity",
+      "type": "number",
+      "unit": "kVA"
+    },
+    "capacity_kw": {
+      "label": "Capacity",
+      "type": "number",
+      "unit": "kW"
+    },
+    "capacity_l": {
+      "label": "Capacity",
+      "type": "number",
+      "unit": "litres"
+    },
+    "capacity_l_per_day": {
+      "label": "Capacity l per day",
+      "type": "text"
+    },
+    "capacity_mah": {
+      "label": "Capacity",
+      "type": "number",
+      "unit": "mAh"
+    },
+    "capacity_ton": {
+      "label": "Capacity",
+      "type": "number",
+      "unit": "ton"
+    },
+    "capacity_va": {
+      "label": "Capacity",
+      "type": "number",
+      "unit": "VA"
+    },
+    "cellular": {
+      "label": "Cellular",
+      "type": "boolean"
+    },
+    "channels": {
+      "label": "Channels",
+      "type": "text"
+    },
+    "charging_time_h": {
+      "label": "Charging time",
+      "type": "number",
+      "unit": "hours"
+    },
+    "charging_w": {
+      "label": "Fast charging",
+      "type": "number",
+      "unit": "W"
+    },
+    "color_printing": {
+      "label": "Color printing",
+      "type": "boolean"
+    },
+    "compatible_os": {
+      "label": "Compatible OS",
+      "type": "text"
+    },
+    "condenser_coil": {
+      "label": "Condenser coil",
+      "type": "choice",
+      "values": [
+        "Copper",
+        "Aluminium"
+      ]
+    },
+    "connectivity": {
+      "label": "Connectivity",
+      "type": "text"
+    },
+    "connector_type": {
+      "label": "Connector type",
+      "type": "text"
+    },
+    "convection": {
+      "label": "Convection",
+      "type": "boolean"
+    },
+    "convertible": {
+      "label": "Convertible",
+      "type": "boolean"
+    },
+    "cooler_type": {
+      "label": "Cooler type",
+      "type": "text"
+    },
+    "cooling_capacity_lph": {
+      "label": "Cooling capacity",
+      "type": "number",
+      "unit": "L/h"
+    },
+    "cordless": {
+      "label": "Cordless",
+      "type": "boolean"
+    },
+    "coverage_sqft": {
+      "label": "Coverage",
+      "type": "number",
+      "unit": "sq ft"
+    },
+    "cuff_size": {
+      "label": "Cuff size",
+      "type": "text"
+    },
+    "cutting_width_cm": {
+      "label": "Cutting width",
+      "type": "number",
+      "unit": "cm"
+    },
+    "cycle_type": {
+      "label": "Cycle type",
+      "type": "text"
+    },
+    "defrost_type": {
+      "label": "Defrost",
+      "type": "choice",
+      "values": [
+        "Direct cool",
+        "Frost free"
+      ]
+    },
+    "disc_drive": {
+      "label": "Disc drive",
+      "type": "boolean"
+    },
+    "dispensing_type": {
+      "label": "Dispensing type",
+      "type": "text"
+    },
+    "display_size_in": {
+      "label": "Display size",
+      "type": "number",
+      "unit": "inches"
+    },
+    "display_type": {
+      "label": "Display type",
+      "type": "choice",
+      "values": [
+        "LCD",
+        "LED",
+        "IPS",
+        "OLED",
+        "AMOLED",
+        "Super AMOLED",
+        "Retina",
+        "e-ink"
+      ]
+    },
+    "dock_type": {
+      "label": "Dock type",
+      "type": "text"
+    },
+    "dolby_atmos": {
+      "label": "Dolby atmos",
+      "type": "boolean"
+    },
+    "door_type": {
+      "label": "Door type",
+      "type": "choice",
+      "values": [
+        "Single door",
+        "Double door",
+        "Triple door",
+        "Side-by-side",
+        "French door"
+      ]
+    },
+    "doors": {
+      "label": "Doors",
+      "type": "text"
+    },
+    "driver_mm": {
+      "label": "Driver",
+      "type": "number",
+      "unit": "mm"
+    },
+    "dryer_type": {
+      "label": "Dryer type",
+      "type": "text"
+    },
+    "duplex": {
+      "label": "Duplex",
+      "type": "boolean"
+    },
+    "dust_capacity_l": {
+      "label": "Dust capacity",
+      "type": "number",
+      "unit": "L"
+    },
+    "energy_star_rating": {
+      "label": "BEE star rating",
+      "type": "choice",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "engine_cc": {
+      "label": "Engine capacity",
+      "type": "number",
+      "unit": "cc"
+    },
+    "expandable_storage": {
+      "label": "Expandable storage",
+      "type": "boolean"
+    },
+    "fan_type": {
+      "label": "Fan type",
+      "type": "text"
+    },
+    "filter_type": {
+      "label": "Filter type",
+      "type": "text"
+    },
+    "fins": {
+      "label": "Fins",
+      "type": "text"
+    },
+    "firmness": {
+      "label": "Firmness",
+      "type": "text"
+    },
+    "flow_lph": {
+      "label": "Flow",
+      "type": "number",
+      "unit": "L/h"
+    },
+    "flow_lpm": {
+      "label": "Flow",
+      "type": "number",
+      "unit": "L/min"
+    },
+    "flow_rate_lph": {
+      "label": "Flow rate",
+      "type": "number",
+      "unit": "L/h"
+    },
+    "flywheel_kg": {
+      "label": "Flywheel",
+      "type": "number",
+      "unit": "kg"
+    },
+    "for_appliance": {
+      "label": "For appliance",
+      "type": "text"
+    },
+    "form_factor": {
+      "label": "Form factor",
+      "type": "text"
+    },
+    "frame_size": {
+      "label": "Frame size",
+      "type": "text"
+    },
+    "front_camera_mp": {
+      "label": "Front camera",
+      "type": "number",
+      "unit": "MP"
+    },
+    "fuel_type": {
+      "label": "Fuel",
+      "type": "choice",
+      "values": [
+        "Petrol",
+        "Diesel",
+        "CNG",
+        "Electric",
+        "Hybrid"
+      ]
+    },
+    "functions": {
+      "label": "Functions",
+      "type": "text"
+    },
+    "gears": {
+      "label": "Gears",
+      "type": "text"
+    },
+    "geyser_type": {
+      "label": "Geyser type",
+      "type": "choice",
+      "values": [
+        "Storage",
+        "Instant",
+        "Gas"
+      ]
+    },
+    "glass_type": {
+      "label": "Glass type",
+      "type": "text"
+    },
+    "gps": {
+      "label": "GPS",
+      "type": "boolean"
+    },
+    "gpu": {
+      "label": "Graphics card",
+      "type": "text"
+    },
+    "grid_type": {
+      "label": "Grid type",
+      "type": "text"
+    },
+    "grinder_type": {
+      "label": "Grinder type",
+      "type": "text"
+    },
+    "hd": {
+      "label": "HD",
+      "type": "boolean"
+    },
+    "hdr": {
+      "label": "HDR",
+      "type": "text"
+    },
+    "head_m": {
+      "label": "Head",
+      "type": "number",
+      "unit": "m"
+    },
+    "heart_rate": {
+      "label": "Heart rate",
+      "type": "boolean"
+    },
+    "heat_settings": {
+      "label": "Heat settings",
+      "type": "text"
+    },
+    "heater_type": {
+      "label": "Heater type",
+      "type": "text"
+    },
+    "hob_type": {
+      "label": "Hob type",
+      "type": "text"
+    },
+    "hot_cold": {
+      "label": "Hot cold",
+      "type": "boolean"
+    },
+    "hot_water": {
+      "label": "Hot water",
+      "type": "boolean"
+    },
+    "inbuilt_heater": {
+      "label": "Inbuilt heater",
+      "type": "boolean"
+    },
+    "incline": {
+      "label": "Incline",
+      "type": "boolean"
+    },
+    "induction_compatible": {
+      "label": "Induction compatible",
+      "type": "text"
+    },
+    "interface": {
+      "label": "Interface",
+      "type": "text"
+    },
+    "inverter": {
+      "label": "Inverter technology",
+      "type": "boolean"
+    },
+    "inverter_compressor": {
+      "label": "Inverter technology",
+      "type": "boolean"
+    },
+    "inverter_kw": {
+      "label": "Inverter",
+      "type": "number",
+      "unit": "kW"
+    },
+    "inverter_motor": {
+      "label": "Inverter technology",
+      "type": "boolean"
+    },
+    "ip_rating": {
+      "label": "Water and dust resistance",
+      "type": "choice",
+      "values": [
+        "IP52",
+        "IP53",
+        "IP54",
+        "IP55",
+        "IP65",
+        "IP67",
+        "IP68",
+        "IP69"
+      ]
+    },
+    "iron_type": {
+      "label": "Iron type",
+      "type": "text"
+    },
+    "jars": {
+      "label": "Jars",
+      "type": "text"
+    },
+    "juicer_type": {
+      "label": "Juicer type",
+      "type": "text"
+    },
+    "keep_warm": {
+      "label": "Keep warm",
+      "type": "boolean"
+    },
+    "layers": {
+      "label": "Layers",
+      "type": "text"
+    },
+    "layout": {
+      "label": "Layout",
+      "type": "text"
+    },
+    "light_source": {
+      "label": "Light source",
+      "type": "text"
+    },
+    "lines": {
+      "label": "Lines",
+      "type": "text"
+    },
+    "load_type": {
+      "label": "Load type",
+      "type": "choice",
+      "values": [
+        "Front load",
+        "Top load"
+      ]
+    },
+    "machine_type": {
+      "label": "Machine type",
+      "type": "text"
+    },
+    "mapping": {
+      "label": "Mapping",
+      "type": "boolean"
+    },
+    "massager_type": {
+      "label": "Massager type",
+      "type": "text"
+    },
+    "material": {
+      "label": "Material",
+      "type": "text"
+    },
+    "mattress_type": {
+      "label": "Mattress type",
+      "type": "text"
+    },
+    "max_speed_kmph": {
+      "label": "Max speed",
+      "type": "number",
+      "unit": "km/h"
+    },
+    "max_speed_mbps": {
+      "label": "Max speed",
+      "type": "number",
+      "unit": "Mbps"
+    },
+    "max_weight_kg": {
+      "label": "Max weight",
+      "type": "number",
+      "unit": "kg"
+    },
+    "memory_readings": {
+      "label": "Memory readings",
+      "type": "text"
+    },
+    "mesh": {
+      "label": "Mesh",
+      "type": "boolean"
+    },
+    "microwave_type": {
+      "label": "Microwave type",
+      "type": "text"
+    },
+    "mileage_kmpl": {
+      "label": "Mileage",
+      "type": "number",
+      "unit": "km/l"
+    },
+    "modes": {
+      "label": "Modes",
+      "type": "text"
+    },
+    "mopping": {
+      "label": "Mopping",
+      "type": "boolean"
+    },
+    "motor_hp": {
+      "label": "Motor",
+      "type": "number",
+      "unit": "HP"
+    },
+    "motor_type": {
+      "label": "Motor type",
+      "type": "choice",
+      "values": [
+        "Induction",
+        "BLDC"
+      ]
+    },
+    "motor_w": {
+      "label": "Motor",
+      "type": "number",
+      "unit": "W"
+    },
+    "motorised": {
+      "label": "Motorised",
+      "type": "boolean"
+    },
+    "network": {
+      "label": "Network",
+      "type": "choice",
+      "values": [
+        "4G",
+        "5G"
+      ]
+    },
+    "night_vision": {
+      "label": "Night vision",
+      "type": "boolean"
+    },
+    "os": {
+      "label": "Operating system",
+      "type": "text"
+    },
+    "outlets": {
+      "label": "Outlets",
+      "type": "text"
+    },
+    "output_w": {
+      "label": "Output",
+      "type": "number",
+      "unit": "W"
+    },
+    "pan_tilt": {
+      "label": "Pan tilt",
+      "type": "boolean"
+    },
+    "panel_type": {
+      "label": "Panel type",
+      "type": "choice",
+      "values": [
+        "LED",
+        "QLED",
+        "OLED",
+        "Mini-LED",
+        "IPS",
+        "VA"
+      ]
+    },
+    "phase": {
+      "label": "Phase",
+      "type": "text"
+    },
+    "place_settings": {
+      "label": "Place settings",
+      "type": "text"
+    },
+    "ports": {
+      "label": "Ports",
+      "type": "text"
+    },
+    "power_hp": {
+      "label": "Power",
+      "type": "number",
+      "unit": "HP"
+    },
+    "power_kw": {
+      "label": "Power",
+      "type": "number",
+      "unit": "kW"
+    },
+    "power_source": {
+      "label": "Power source",
+      "type": "text"
+    },
+    "power_w": {
+      "label": "Power",
+      "type": "number",
+      "unit": "W"
+    },
+    "preset_menus": {
+      "label": "Preset menus",
+      "type": "text"
+    },
+    "presets": {
+      "label": "Presets",
+      "type": "text"
+    },
+    "pressure_bar": {
+      "label": "Pressure",
+      "type": "number",
+      "unit": "bar"
+    },
+    "print_type": {
+      "label": "Print type",
+      "type": "text"
+    },
+    "processor": {
+      "label": "Processor",
+      "type": "text"
+    },
+    "programs": {
+      "label": "Programs",
+      "type": "text"
+    },
+    "provider": {
+      "label": "Provider",
+      "type": "text"
+    },
+    "psu_w": {
+      "label": "Power supply",
+      "type": "number",
+      "unit": "W"
+    },
+    "pump_type": {
+      "label": "Pump type",
+      "type": "text"
+    },
+    "purification_rate_lph": {
+      "label": "Purification rate",
+      "type": "number",
+      "unit": "L/h"
+    },
+    "purification_type": {
+      "label": "Purification",
+      "type": "choice",
+      "values": [
+        "RO",
+        "UV",
+        "UF",
+        "RO+UV",
+        "RO+UV+UF",
+        "Gravity"
+      ]
+    },
+    "ram_gb": {
+      "label": "Memory (RAM)",
+      "type": "number",
+      "unit": "GB"
+    },
+    "range_km": {
+      "label": "Range",
+      "type": "number",
+      "unit": "km"
+    },
+    "rear_camera_mp": {
+      "label": "Rear camera",
+      "type": "number",
+      "unit": "MP"
+    },
+    "recliner": {
+      "label": "Recliner",
+      "type": "boolean"
+    },
+    "recording": {
+      "label": "Recording",
+      "type": "boolean"
+    },
+    "recording_type": {
+      "label": "Recording type",
+      "type": "text"
+    },
+    "refresh_rate_hz": {
+      "label": "Refresh rate",
+      "type": "number",
+      "unit": "Hz"
+    },
+    "refrigerant": {
+      "label": "Refrigerant",
+      "type": "choice",
+      "values": [
+        "R32",
+        "R410A",
+        "R290"
+      ]
+    },
+    "registration_number": {
+      "label": "Registration number",
+      "type": "text"
+    },
+    "remote": {
+      "label": "Remote",
+      "type": "boolean"
+    },
+    "resistance_type": {
+      "label": "Resistance type",
+      "type": "text"
+    },
+    "resolution": {
+      "label": "Resolution",
+      "type": "choice",
+      "values": [
+        "HD",
+        "Full HD",
+        "2K",
+        "4K",
+        "8K",
+        "custom"
+      ]
+    },
+    "rotisserie": {
+      "label": "Rotisserie",
+      "type": "boolean"
+    },
+    "rpm": {
+      "label": "Spin speed",
+      "type": "number",
+      "unit": "rpm"
+    },
+    "seating": {
+      "label": "Seating",
+      "type": "text"
+    },
+    "sim_slots": {
+      "label": "SIM",
+      "type": "choice",
+      "values": [
+        "Single",
+        "Dual",
+        "eSIM"
+      ]
+    },
+    "size": {
+      "label": "Size",
+      "type": "text"
+    },
+    "slots": {
+      "label": "Slots",
+      "type": "text"
+    },
+    "smart": {
+      "label": "Smart",
+      "type": "boolean"
+    },
+    "smart_os": {
+      "label": "Smart OS",
+      "type": "text"
+    },
+    "soleplate": {
+      "label": "Soleplate",
+      "type": "text"
+    },
+    "speaker_w": {
+      "label": "Speaker",
+      "type": "number",
+      "unit": "W"
+    },
+    "speed_rpm": {
+      "label": "Speed",
+      "type": "number",
+      "unit": "rpm"
+    },
+    "speed_settings": {
+      "label": "Speed settings",
+      "type": "text"
+    },
+    "spo2": {
+      "label": "SpO2",
+      "type": "boolean"
+    },
+    "start_type": {
+      "label": "Start type",
+      "type": "text"
+    },
+    "stitches": {
+      "label": "Stitches",
+      "type": "text"
+    },
+    "storage": {
+      "label": "Storage",
+      "type": "boolean"
+    },
+    "storage_gb": {
+      "label": "Storage",
+      "type": "number",
+      "unit": "GB"
+    },
+    "storage_l": {
+      "label": "Storage",
+      "type": "number",
+      "unit": "L"
+    },
+    "storage_tank_l": {
+      "label": "Storage tank",
+      "type": "number",
+      "unit": "L"
+    },
+    "storage_tb": {
+      "label": "Storage",
+      "type": "number",
+      "unit": "TB"
+    },
+    "storage_type": {
+      "label": "Storage type",
+      "type": "choice",
+      "values": [
+        "SSD",
+        "HDD",
+        "eMMC"
+      ]
+    },
+    "styler_type": {
+      "label": "Styler type",
+      "type": "text"
+    },
+    "stylus_support": {
+      "label": "Stylus support",
+      "type": "boolean"
+    },
+    "suction_m3h": {
+      "label": "Suction",
+      "type": "number",
+      "unit": "m³/h"
+    },
+    "suction_pa": {
+      "label": "Suction",
+      "type": "number",
+      "unit": "Pa"
+    },
+    "sweep_mm": {
+      "label": "Sweep",
+      "type": "number",
+      "unit": "mm"
+    },
+    "tank_l": {
+      "label": "Tank",
+      "type": "number",
+      "unit": "L"
+    },
+    "tank_material": {
+      "label": "Tank material",
+      "type": "text"
+    },
+    "tank_ml": {
+      "label": "Tank",
+      "type": "number",
+      "unit": "ml"
+    },
+    "tds_controller": {
+      "label": "TDS controller",
+      "type": "boolean"
+    },
+    "thickness_in": {
+      "label": "Thickness",
+      "type": "number",
+      "unit": "in"
+    },
+    "throw_type": {
+      "label": "Throw type",
+      "type": "text"
+    },
+    "top_material": {
+      "label": "Top material",
+      "type": "text"
+    },
+    "top_speed_kmph": {
+      "label": "Top speed",
+      "type": "number",
+      "unit": "km/h"
+    },
+    "transmission": {
+      "label": "Transmission",
+      "type": "choice",
+      "values": [
+        "Manual",
+        "Automatic",
+        "AMT",
+        "CVT"
+      ]
+    },
+    "two_way_audio": {
+      "label": "Two way audio",
+      "type": "boolean"
+    },
+    "unlock_methods": {
+      "label": "Unlock methods",
+      "type": "text"
+    },
+    "vacuum_type": {
+      "label": "Vacuum type",
+      "type": "text"
+    },
+    "video": {
+      "label": "Video",
+      "type": "boolean"
+    },
+    "voltage_v": {
+      "label": "Voltage",
+      "type": "number",
+      "unit": "V"
+    },
+    "warranty_months": {
+      "label": "Warranty period",
+      "type": "number",
+      "unit": "months"
+    },
+    "wash_programs": {
+      "label": "Wash programs",
+      "type": "text"
+    },
+    "water_resistance_atm": {
+      "label": "Water resistance",
+      "type": "number",
+      "unit": "ATM"
+    },
+    "waterproof": {
+      "label": "Waterproof",
+      "type": "boolean"
+    },
+    "waveform": {
+      "label": "Waveform",
+      "type": "text"
+    },
+    "weight_kg": {
+      "label": "Weight",
+      "type": "number",
+      "unit": "kg"
+    },
+    "wheel_size_in": {
+      "label": "Wheel size",
+      "type": "number",
+      "unit": "in"
+    },
+    "width_cm": {
+      "label": "Width",
+      "type": "number",
+      "unit": "cm"
+    },
+    "wifi_standard": {
+      "label": "Wi-Fi standard",
+      "type": "text"
+    },
+    "working_range_v": {
+      "label": "Working range",
+      "type": "number",
+      "unit": "V"
+    }
+  },
+  "parts": {
+    "ac-compressor": {
+      "label": "AC compressor",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "adapter": {
+      "label": "Adapter",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "air-filter": {
+      "label": "Air filter",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "alternator": {
+      "label": "Alternator",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "amplifier": {
+      "label": "Amplifier",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "anode-rod": {
+      "label": "Anode rod",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "antennas": {
+      "label": "Antennas",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "armrests": {
+      "label": "Armrests",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "back-glass": {
+      "label": "Back glass",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "backlight": {
+      "label": "Backlight",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "base": {
+      "label": "Base",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "basket": {
+      "label": "Basket",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "batteries": {
+      "label": "Batteries",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "battery": {
+      "label": "Battery",
+      "ownWarranty": true,
+      "wearPart": false
+    },
+    "battery-cells": {
+      "label": "Battery cells",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "belt": {
+      "label": "Belt",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "blade": {
+      "label": "Blade",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "blades": {
+      "label": "Blades",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "bobbin-case": {
+      "label": "Bobbin case",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "booster-pump": {
+      "label": "Booster pump",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "bowl": {
+      "label": "Bowl",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "brake-pads": {
+      "label": "Brake pads",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "brake-shoes": {
+      "label": "Brake shoes",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "brakes": {
+      "label": "Brakes",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "brush-heads": {
+      "label": "Brush heads",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "brushes": {
+      "label": "Brushes",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "burners": {
+      "label": "Burners",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "cable": {
+      "label": "Cable",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "cables": {
+      "label": "Cables",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "camera": {
+      "label": "Camera",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "cameras": {
+      "label": "Cameras",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "capacitor": {
+      "label": "Capacitor",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "carbon-filter": {
+      "label": "Carbon filter",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "cartridge-or-ink-tank": {
+      "label": "Cartridge or ink tank",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "chain": {
+      "label": "Chain",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "chain-sprocket": {
+      "label": "Chain sprocket",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "charger": {
+      "label": "Charger",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "charging-cable": {
+      "label": "Charging cable",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "charging-case": {
+      "label": "Charging case",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "charging-port": {
+      "label": "Charging port",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "chime": {
+      "label": "Chime",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "chuck": {
+      "label": "Chuck",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "clutch": {
+      "label": "Clutch",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "clutch-plates": {
+      "label": "Clutch plates",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "coil": {
+      "label": "Coil",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "compressor": {
+      "label": "Compressor",
+      "ownWarranty": true,
+      "wearPart": false
+    },
+    "condenser-coil": {
+      "label": "Condenser coil",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "connector": {
+      "label": "Connector",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "console": {
+      "label": "Console",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "control-board": {
+      "label": "Control board",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "control-panel": {
+      "label": "Control panel",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "controller": {
+      "label": "Controller",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "cooling-fan": {
+      "label": "Cooling fan",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "cooling-pads": {
+      "label": "Cooling pads",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "cord": {
+      "label": "Cord",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "countertop": {
+      "label": "Countertop",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "coupler": {
+      "label": "Coupler",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "cover": {
+      "label": "Cover",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "cuff": {
+      "label": "Cuff",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "cushions": {
+      "label": "Cushions",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "cvt-belt": {
+      "label": "CVT belt",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "defrost-heater": {
+      "label": "Defrost heater",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "disc-drive": {
+      "label": "Disc drive",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "dish-lnb": {
+      "label": "Dish/LNB",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "display": {
+      "label": "Display",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "door-gasket": {
+      "label": "Door gasket",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "door-seal": {
+      "label": "Door seal",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "door-switch": {
+      "label": "Door switch",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "drain-pump": {
+      "label": "Drain pump",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "drawer-channels": {
+      "label": "Drawer channels",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "drive": {
+      "label": "Drive",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "drum": {
+      "label": "Drum",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "dust-bag": {
+      "label": "Dust bag",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "dvr-nvr": {
+      "label": "DVR/NVR",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "ear-tips": {
+      "label": "Ear tips",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "enclosure": {
+      "label": "Enclosure",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "engine": {
+      "label": "Engine",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "engine-or-motor": {
+      "label": "Engine or motor",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "eyepiece": {
+      "label": "Eyepiece",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "fan": {
+      "label": "Fan",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "fan-motor": {
+      "label": "Fan motor",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "filter": {
+      "label": "Filter",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "fingerprint-sensor": {
+      "label": "Fingerprint sensor",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "float-valve": {
+      "label": "Float valve",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "flywheel": {
+      "label": "Flywheel",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "frame": {
+      "label": "Frame",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "front-camera": {
+      "label": "Front camera",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "gas-hose": {
+      "label": "Gas hose",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "gas-lift": {
+      "label": "Gas lift",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "gas-refill": {
+      "label": "Gas refill",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "gasket": {
+      "label": "Gasket",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "gaskets": {
+      "label": "Gaskets",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "gears": {
+      "label": "Gears",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "glass-top": {
+      "label": "Glass top",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "graphics-card": {
+      "label": "Graphics card",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "grinder": {
+      "label": "Grinder",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "grinding-stones-roller": {
+      "label": "Grinding stones/roller",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "gun": {
+      "label": "Gun",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "handle": {
+      "label": "Handle",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "handset": {
+      "label": "Handset",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "hard-disk": {
+      "label": "Hard disk",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "heater": {
+      "label": "Heater",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "heating-element": {
+      "label": "Heating element",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "heating-plate": {
+      "label": "Heating plate",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "hepa-filter": {
+      "label": "HEPA filter",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "hinge": {
+      "label": "Hinge",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "hinges": {
+      "label": "Hinges",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "hose": {
+      "label": "Hose",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "hydraulic-lift": {
+      "label": "Hydraulic lift",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "ignition": {
+      "label": "Ignition",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "impeller": {
+      "label": "Impeller",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "indoor-fan-motor": {
+      "label": "Indoor fan motor",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "indoor-screen": {
+      "label": "Indoor screen",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "infotainment": {
+      "label": "Infotainment",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "inlet-valve": {
+      "label": "Inlet valve",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "inner-pot": {
+      "label": "Inner pot",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "inner-tank": {
+      "label": "Inner tank",
+      "ownWarranty": true,
+      "wearPart": false
+    },
+    "inverter": {
+      "label": "Inverter",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "inverter-board": {
+      "label": "Inverter board",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "inverter-unit": {
+      "label": "Inverter unit",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "jar": {
+      "label": "Jar",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "jars": {
+      "label": "Jars",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "keyboard": {
+      "label": "Keyboard",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "keypad": {
+      "label": "Keypad",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "knobs": {
+      "label": "Knobs",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "lamp-or-light-source": {
+      "label": "Lamp or light source",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "lens": {
+      "label": "Lens",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "lid": {
+      "label": "Lid",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "lights": {
+      "label": "Lights",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "lint-filter": {
+      "label": "Lint filter",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "locks": {
+      "label": "Locks",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "magnetron": {
+      "label": "Magnetron",
+      "ownWarranty": true,
+      "wearPart": false
+    },
+    "main-brush": {
+      "label": "Main brush",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "mattress-core": {
+      "label": "Mattress core",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "mechanism": {
+      "label": "Mechanism",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "memory-card": {
+      "label": "Memory card",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "mesh-filter": {
+      "label": "Mesh filter",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "microphone": {
+      "label": "Microphone",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "mop-pad": {
+      "label": "Mop pad",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "motherboard": {
+      "label": "Motherboard",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "motor": {
+      "label": "Motor",
+      "ownWarranty": true,
+      "wearPart": false
+    },
+    "mount": {
+      "label": "Mount",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "mounting": {
+      "label": "Mounting",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "needle": {
+      "label": "Needle",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "oscillation-gear": {
+      "label": "Oscillation gear",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "outdoor-fan-motor": {
+      "label": "Outdoor fan motor",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "outlet": {
+      "label": "Outlet",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "panel": {
+      "label": "Panel",
+      "ownWarranty": true,
+      "wearPart": false
+    },
+    "panels": {
+      "label": "Panels",
+      "ownWarranty": true,
+      "wearPart": false
+    },
+    "pcb": {
+      "label": "PCB",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "pedals": {
+      "label": "Pedals",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "plates": {
+      "label": "Plates",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "power-adapter": {
+      "label": "Power adapter",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "power-board": {
+      "label": "Power board",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "power-supply": {
+      "label": "Power supply",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "pre-filter": {
+      "label": "Pre-filter",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "pressure-switch": {
+      "label": "Pressure switch",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "print-head": {
+      "label": "Print head",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "pump": {
+      "label": "Pump",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "ram": {
+      "label": "RAM",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "rear-camera": {
+      "label": "Rear camera",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "recliner-mechanism": {
+      "label": "Recliner mechanism",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "regulator": {
+      "label": "Regulator",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "relay": {
+      "label": "Relay",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "remote": {
+      "label": "Remote",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "resin": {
+      "label": "Resin",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "resistance": {
+      "label": "Resistance",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "ro-membrane": {
+      "label": "RO membrane",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "roller": {
+      "label": "Roller",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "rollers": {
+      "label": "Rollers",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "safety-valve": {
+      "label": "Safety valve",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "salt-tank": {
+      "label": "Salt tank",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "satellite-speakers": {
+      "label": "Satellite speakers",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "sediment-filter": {
+      "label": "Sediment filter",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "sensor": {
+      "label": "Sensor",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "sensors": {
+      "label": "Sensors",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "side-brushes": {
+      "label": "Side brushes",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "sliding-channel": {
+      "label": "Sliding channel",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "smps": {
+      "label": "SMPS",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "soleplate": {
+      "label": "Soleplate",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "spark-plug": {
+      "label": "Spark plug",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "speaker": {
+      "label": "Speaker",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "speakers": {
+      "label": "Speakers",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "spray-arms": {
+      "label": "Spray arms",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "ssd": {
+      "label": "SSD",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "ssd-hdd": {
+      "label": "SSD/HDD",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "stabilizer": {
+      "label": "Stabilizer",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "stand": {
+      "label": "Stand",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "storage": {
+      "label": "Storage",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "storage-tank": {
+      "label": "Storage tank",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "strap": {
+      "label": "Strap",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "subwoofer": {
+      "label": "Subwoofer",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "tank": {
+      "label": "Tank",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "taps": {
+      "label": "Taps",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "terminals": {
+      "label": "Terminals",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "thermostat": {
+      "label": "Thermostat",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "timer": {
+      "label": "Timer",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "traction-battery": {
+      "label": "Traction battery",
+      "ownWarranty": true,
+      "wearPart": false
+    },
+    "transformer": {
+      "label": "Transformer",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "turntable-motor": {
+      "label": "Turntable motor",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "tyres": {
+      "label": "Tyres",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "upholstery": {
+      "label": "Upholstery",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "uv-lamp": {
+      "label": "UV lamp",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "valve": {
+      "label": "Valve",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "viewing-card": {
+      "label": "Viewing card",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "wall-mount": {
+      "label": "Wall mount",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "water-filter": {
+      "label": "Water filter",
+      "ownWarranty": false,
+      "wearPart": true
+    },
+    "water-tank": {
+      "label": "Water tank",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "wheels": {
+      "label": "Wheels",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "whistle-weight": {
+      "label": "Whistle/weight",
+      "ownWarranty": false,
+      "wearPart": false
+    },
+    "wiper-blades": {
+      "label": "Wiper blades",
+      "ownWarranty": false,
+      "wearPart": true
+    }
+  },
+  "categories": [
+    {
+      "id": "mobile",
+      "name": "Mobile & wearables",
+      "image": "/catalog/mobile/category.svg",
+      "color": {
+        "background": "#fce7f3",
+        "ink": "#be185d"
+      },
+      "products": [
+        {
+          "id": "smartphone",
+          "name": "Smartphone",
+          "aliases": [
+            "mobile",
+            "phone",
+            "cell phone",
+            "iPhone",
+            "mobile phone",
+            "cellphone"
+          ],
+          "image": "/catalog/mobile/smartphone.svg",
+          "parts": [
+            "Battery",
+            "Display",
+            "Charging port",
+            "Rear camera",
+            "Front camera",
+            "Speaker",
+            "Microphone",
+            "Back glass"
+          ],
+          "partIds": [
+            "battery",
+            "display",
+            "charging-port",
+            "rear-camera",
+            "front-camera",
+            "speaker",
+            "microphone",
+            "back-glass"
+          ],
+          "specificationIds": [
+            "display_size_in",
+            "display_type",
+            "resolution",
+            "refresh_rate_hz",
+            "processor",
+            "ram_gb",
+            "storage_gb",
+            "expandable_storage",
+            "rear_camera_mp",
+            "front_camera_mp",
+            "battery_mah",
+            "charging_w",
+            "ip_rating",
+            "network",
+            "sim_slots",
+            "os"
+          ],
+          "specifications": [
+            "Display size",
+            "Display type",
+            "Resolution",
+            "Refresh rate",
+            "Processor",
+            "Memory (RAM)",
+            "Storage",
+            "Expandable storage",
+            "Rear camera",
+            "Front camera",
+            "Battery capacity",
+            "Fast charging",
+            "Water and dust resistance",
+            "Network",
+            "SIM",
+            "Operating system"
+          ],
+          "keySpecifications": [
+            "Storage",
+            "Memory (RAM)",
+            "Rear camera",
+            "Battery capacity",
+            "Display size",
+            "Water and dust resistance"
+          ],
+          "recurringService": false,
+          "typicalService": "Battery replacement when health drops below ~80%"
+        },
+        {
+          "id": "feature-phone",
+          "name": "Feature phone",
+          "aliases": [
+            "keypad phone",
+            "basic phone"
+          ],
+          "image": "/catalog/mobile/feature-phone.svg",
+          "parts": [
+            "Battery",
+            "Keypad",
+            "Display",
+            "Charging port"
+          ],
+          "partIds": [
+            "battery",
+            "keypad",
+            "display",
+            "charging-port"
+          ],
+          "specificationIds": [
+            "display_size_in",
+            "battery_mah",
+            "sim_slots",
+            "network",
+            "rear_camera_mp"
+          ],
+          "specifications": [
+            "Display size",
+            "Battery capacity",
+            "SIM",
+            "Network",
+            "Rear camera"
+          ],
+          "keySpecifications": [
+            "Display size",
+            "Battery capacity",
+            "SIM",
+            "Network"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "tablet",
+          "name": "Tablet",
+          "aliases": [
+            "iPad"
+          ],
+          "image": "/catalog/mobile/tablet.svg",
+          "parts": [
+            "Battery",
+            "Display",
+            "Charging port",
+            "Camera"
+          ],
+          "partIds": [
+            "battery",
+            "display",
+            "charging-port",
+            "camera"
+          ],
+          "specificationIds": [
+            "display_size_in",
+            "display_type",
+            "resolution",
+            "ram_gb",
+            "storage_gb",
+            "rear_camera_mp",
+            "front_camera_mp",
+            "battery_mah",
+            "network",
+            "stylus_support",
+            "os"
+          ],
+          "specifications": [
+            "Display size",
+            "Display type",
+            "Resolution",
+            "Memory (RAM)",
+            "Storage",
+            "Rear camera",
+            "Front camera",
+            "Battery capacity",
+            "Network",
+            "Stylus support",
+            "Operating system"
+          ],
+          "keySpecifications": [
+            "Storage",
+            "Memory (RAM)",
+            "Display size",
+            "Battery capacity"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "smartwatch",
+          "name": "Smartwatch",
+          "aliases": [
+            "watch",
+            "Apple Watch",
+            "Galaxy Watch"
+          ],
+          "image": "/catalog/mobile/smartwatch.svg",
+          "parts": [
+            "Battery",
+            "Display",
+            "Strap",
+            "Sensors"
+          ],
+          "partIds": [
+            "battery",
+            "display",
+            "strap",
+            "sensors"
+          ],
+          "specificationIds": [
+            "display_size_in",
+            "display_type",
+            "battery_life_days",
+            "water_resistance_atm",
+            "ip_rating",
+            "gps",
+            "cellular",
+            "compatible_os"
+          ],
+          "specifications": [
+            "Display size",
+            "Display type",
+            "Battery life",
+            "Water resistance",
+            "Water and dust resistance",
+            "GPS",
+            "Cellular",
+            "Compatible OS"
+          ],
+          "keySpecifications": [
+            "Display size",
+            "Battery life",
+            "Water resistance",
+            "GPS"
+          ],
+          "recurringService": false,
+          "typicalService": "Strap and battery as needed"
+        },
+        {
+          "id": "fitness-band",
+          "name": "Fitness band",
+          "aliases": [
+            "fitness tracker"
+          ],
+          "image": "/catalog/mobile/fitness-band.svg",
+          "parts": [
+            "Battery",
+            "Strap",
+            "Display"
+          ],
+          "partIds": [
+            "battery",
+            "strap",
+            "display"
+          ],
+          "specificationIds": [
+            "display_type",
+            "battery_life_days",
+            "water_resistance_atm",
+            "heart_rate",
+            "spo2"
+          ],
+          "specifications": [
+            "Display type",
+            "Battery life",
+            "Water resistance",
+            "Heart rate",
+            "SpO2"
+          ],
+          "keySpecifications": [
+            "Display type",
+            "Battery life",
+            "Water resistance",
+            "Heart rate"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "earbuds",
+          "name": "Earbuds",
+          "aliases": [
+            "TWS",
+            "earphones",
+            "AirPods",
+            "headset",
+            "neckband",
+            "headphones"
+          ],
+          "image": "/catalog/mobile/earbuds.svg",
+          "parts": [
+            "Battery",
+            "Charging case",
+            "Ear tips",
+            "Cushions"
+          ],
+          "partIds": [
+            "battery",
+            "charging-case",
+            "ear-tips",
+            "cushions"
+          ],
+          "specificationIds": [
+            "form_factor",
+            "battery_life_h",
+            "anc",
+            "bluetooth_version",
+            "ip_rating",
+            "driver_mm"
+          ],
+          "specifications": [
+            "Form factor",
+            "Battery life",
+            "Active noise cancellation",
+            "Bluetooth version",
+            "Water and dust resistance",
+            "Driver"
+          ],
+          "keySpecifications": [
+            "Form factor",
+            "Battery life",
+            "Active noise cancellation",
+            "Bluetooth version"
+          ],
+          "recurringService": false,
+          "typicalService": "Ear tips and cushions as needed"
+        },
+        {
+          "id": "power-bank",
+          "name": "Power bank",
+          "aliases": [
+            "portable charger"
+          ],
+          "image": "/catalog/mobile/power-bank.svg",
+          "parts": [
+            "Battery cells",
+            "Charging port"
+          ],
+          "partIds": [
+            "battery-cells",
+            "charging-port"
+          ],
+          "specificationIds": [
+            "capacity_mah",
+            "output_w",
+            "ports"
+          ],
+          "specifications": [
+            "Capacity",
+            "Output",
+            "Ports"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Output",
+            "Ports"
+          ],
+          "recurringService": false,
+          "typicalService": "Replace when it swells or stops holding charge"
+        }
+      ]
+    },
+    {
+      "id": "computing",
+      "name": "Computing & networking",
+      "image": "/catalog/computing/category.svg",
+      "color": {
+        "background": "#e0e7ff",
+        "ink": "#4338ca"
+      },
+      "products": [
+        {
+          "id": "laptop",
+          "name": "Laptop",
+          "aliases": [
+            "notebook",
+            "MacBook"
+          ],
+          "image": "/catalog/computing/laptop.svg",
+          "parts": [
+            "Battery",
+            "Display",
+            "Keyboard",
+            "Charger",
+            "Hinge",
+            "SSD",
+            "Cooling fan",
+            "Motherboard"
+          ],
+          "partIds": [
+            "battery",
+            "display",
+            "keyboard",
+            "charger",
+            "hinge",
+            "ssd",
+            "cooling-fan",
+            "motherboard"
+          ],
+          "specificationIds": [
+            "display_size_in",
+            "resolution",
+            "refresh_rate_hz",
+            "processor",
+            "ram_gb",
+            "storage_gb",
+            "storage_type",
+            "gpu",
+            "battery_wh",
+            "weight_kg",
+            "os"
+          ],
+          "specifications": [
+            "Display size",
+            "Resolution",
+            "Refresh rate",
+            "Processor",
+            "Memory (RAM)",
+            "Storage",
+            "Storage type",
+            "Graphics card",
+            "Battery",
+            "Weight",
+            "Operating system"
+          ],
+          "keySpecifications": [
+            "Processor",
+            "Memory (RAM)",
+            "Storage",
+            "Display size"
+          ],
+          "recurringService": true,
+          "typicalService": "Clean fan and repaste every 1–2 years"
+        },
+        {
+          "id": "desktop",
+          "name": "Desktop PC",
+          "aliases": [
+            "computer",
+            "PC"
+          ],
+          "image": "/catalog/computing/desktop.svg",
+          "parts": [
+            "SMPS",
+            "SSD/HDD",
+            "RAM",
+            "Motherboard",
+            "Cooling fan",
+            "Graphics card"
+          ],
+          "partIds": [
+            "smps",
+            "ssd-hdd",
+            "ram",
+            "motherboard",
+            "cooling-fan",
+            "graphics-card"
+          ],
+          "specificationIds": [
+            "processor",
+            "ram_gb",
+            "storage_gb",
+            "storage_type",
+            "gpu",
+            "psu_w",
+            "os"
+          ],
+          "specifications": [
+            "Processor",
+            "Memory (RAM)",
+            "Storage",
+            "Storage type",
+            "Graphics card",
+            "Power supply",
+            "Operating system"
+          ],
+          "keySpecifications": [
+            "Processor",
+            "Memory (RAM)",
+            "Storage",
+            "Storage type"
+          ],
+          "recurringService": true,
+          "typicalService": "Dust cleaning every 6–12 months"
+        },
+        {
+          "id": "monitor",
+          "name": "Monitor",
+          "aliases": [],
+          "image": "/catalog/computing/monitor.svg",
+          "parts": [
+            "Panel",
+            "Power adapter",
+            "Stand"
+          ],
+          "partIds": [
+            "panel",
+            "power-adapter",
+            "stand"
+          ],
+          "specificationIds": [
+            "display_size_in",
+            "resolution",
+            "refresh_rate_hz",
+            "panel_type",
+            "ports"
+          ],
+          "specifications": [
+            "Display size",
+            "Resolution",
+            "Refresh rate",
+            "Panel type",
+            "Ports"
+          ],
+          "keySpecifications": [
+            "Display size",
+            "Resolution",
+            "Refresh rate",
+            "Panel type"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "printer",
+          "name": "Printer",
+          "aliases": [
+            "inkjet",
+            "laser",
+            "ink tank printer"
+          ],
+          "image": "/catalog/computing/printer.svg",
+          "parts": [
+            "Cartridge or ink tank",
+            "Print head",
+            "Roller",
+            "Drum",
+            "Adapter"
+          ],
+          "partIds": [
+            "cartridge-or-ink-tank",
+            "print-head",
+            "roller",
+            "drum",
+            "adapter"
+          ],
+          "specificationIds": [
+            "print_type",
+            "color_printing",
+            "functions",
+            "connectivity",
+            "duplex"
+          ],
+          "specifications": [
+            "Print type",
+            "Color printing",
+            "Functions",
+            "Connectivity",
+            "Duplex"
+          ],
+          "keySpecifications": [
+            "Print type",
+            "Color printing",
+            "Functions",
+            "Connectivity"
+          ],
+          "recurringService": true,
+          "typicalService": "Print-head cleaning when quality drops; drum per page count"
+        },
+        {
+          "id": "router",
+          "name": "Wi-Fi router",
+          "aliases": [
+            "Wi-Fi",
+            "modem",
+            "fibre box"
+          ],
+          "image": "/catalog/computing/router.svg",
+          "parts": [
+            "Power adapter",
+            "Antennas"
+          ],
+          "partIds": [
+            "power-adapter",
+            "antennas"
+          ],
+          "specificationIds": [
+            "wifi_standard",
+            "bands",
+            "max_speed_mbps",
+            "ports",
+            "mesh"
+          ],
+          "specifications": [
+            "Wi-Fi standard",
+            "Bands",
+            "Max speed",
+            "Ports",
+            "Mesh"
+          ],
+          "keySpecifications": [
+            "Wi-Fi standard",
+            "Bands",
+            "Max speed",
+            "Ports"
+          ],
+          "recurringService": false,
+          "typicalService": "Replace every 4–5 years"
+        },
+        {
+          "id": "external-storage",
+          "name": "External storage",
+          "aliases": [
+            "hard disk",
+            "external HDD",
+            "pen drive"
+          ],
+          "image": "/catalog/computing/external-storage.svg",
+          "parts": [
+            "Drive",
+            "Cable",
+            "Enclosure"
+          ],
+          "partIds": [
+            "drive",
+            "cable",
+            "enclosure"
+          ],
+          "specificationIds": [
+            "capacity_gb",
+            "storage_type",
+            "interface"
+          ],
+          "specifications": [
+            "Capacity",
+            "Storage type",
+            "Interface"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Storage type",
+            "Interface"
+          ],
+          "recurringService": false,
+          "typicalService": "Check health yearly"
+        },
+        {
+          "id": "ups-computer",
+          "name": "Computer UPS",
+          "aliases": [
+            "UPS",
+            "uninterruptible power supply"
+          ],
+          "image": "/catalog/computing/ups-computer.svg",
+          "parts": [
+            "Battery",
+            "Inverter board"
+          ],
+          "partIds": [
+            "battery",
+            "inverter-board"
+          ],
+          "specificationIds": [
+            "capacity_va",
+            "backup_min",
+            "outlets"
+          ],
+          "specifications": [
+            "Capacity",
+            "Backup",
+            "Outlets"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Backup",
+            "Outlets"
+          ],
+          "recurringService": true,
+          "typicalService": "Battery every 2–3 years"
+        }
+      ]
+    },
+    {
+      "id": "entertainment",
+      "name": "TV & entertainment",
+      "image": "/catalog/entertainment/category.svg",
+      "color": {
+        "background": "#fae8ff",
+        "ink": "#a21caf"
+      },
+      "products": [
+        {
+          "id": "television",
+          "name": "Television",
+          "aliases": [
+            "TV",
+            "LED TV",
+            "smart TV",
+            "telly"
+          ],
+          "image": "/catalog/entertainment/television.svg",
+          "parts": [
+            "Panel",
+            "Backlight",
+            "Remote",
+            "Power board",
+            "Motherboard",
+            "Wall mount",
+            "Speakers"
+          ],
+          "partIds": [
+            "panel",
+            "backlight",
+            "remote",
+            "power-board",
+            "motherboard",
+            "wall-mount",
+            "speakers"
+          ],
+          "specificationIds": [
+            "display_size_in",
+            "resolution",
+            "panel_type",
+            "refresh_rate_hz",
+            "hdr",
+            "smart_os",
+            "ports",
+            "speaker_w",
+            "energy_star_rating"
+          ],
+          "specifications": [
+            "Display size",
+            "Resolution",
+            "Panel type",
+            "Refresh rate",
+            "HDR",
+            "Smart OS",
+            "Ports",
+            "Speaker",
+            "BEE star rating"
+          ],
+          "keySpecifications": [
+            "Display size",
+            "Resolution",
+            "Panel type",
+            "Smart OS"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "set-top-box",
+          "name": "Set-top box",
+          "aliases": [
+            "DTH",
+            "Tata Play",
+            "Airtel box"
+          ],
+          "image": "/catalog/entertainment/set-top-box.svg",
+          "parts": [
+            "Remote",
+            "Power adapter",
+            "Dish/LNB",
+            "Viewing card"
+          ],
+          "partIds": [
+            "remote",
+            "power-adapter",
+            "dish-lnb",
+            "viewing-card"
+          ],
+          "specificationIds": [
+            "provider",
+            "hd",
+            "recording"
+          ],
+          "specifications": [
+            "Provider",
+            "HD",
+            "Recording"
+          ],
+          "keySpecifications": [
+            "Provider",
+            "HD",
+            "Recording"
+          ],
+          "recurringService": false,
+          "typicalService": "Dish alignment as needed"
+        },
+        {
+          "id": "soundbar",
+          "name": "Soundbar",
+          "aliases": [
+            "home theatre",
+            "speaker system",
+            "woofer"
+          ],
+          "image": "/catalog/entertainment/soundbar.svg",
+          "parts": [
+            "Subwoofer",
+            "Remote",
+            "Satellite speakers",
+            "Amplifier"
+          ],
+          "partIds": [
+            "subwoofer",
+            "remote",
+            "satellite-speakers",
+            "amplifier"
+          ],
+          "specificationIds": [
+            "channels",
+            "output_w",
+            "connectivity",
+            "dolby_atmos"
+          ],
+          "specifications": [
+            "Channels",
+            "Output",
+            "Connectivity",
+            "Dolby atmos"
+          ],
+          "keySpecifications": [
+            "Channels",
+            "Output",
+            "Connectivity",
+            "Dolby atmos"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "smart-speaker",
+          "name": "Smart speaker",
+          "aliases": [
+            "Alexa",
+            "Google Nest"
+          ],
+          "image": "/catalog/entertainment/smart-speaker.svg",
+          "parts": [
+            "Adapter",
+            "Speaker"
+          ],
+          "partIds": [
+            "adapter",
+            "speaker"
+          ],
+          "specificationIds": [
+            "assistant",
+            "output_w",
+            "connectivity"
+          ],
+          "specifications": [
+            "Assistant",
+            "Output",
+            "Connectivity"
+          ],
+          "keySpecifications": [
+            "Assistant",
+            "Output",
+            "Connectivity"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "gaming-console",
+          "name": "Gaming console",
+          "aliases": [
+            "PlayStation",
+            "PS5",
+            "Xbox"
+          ],
+          "image": "/catalog/entertainment/gaming-console.svg",
+          "parts": [
+            "Controller",
+            "Disc drive",
+            "Storage",
+            "Power supply",
+            "Cooling fan"
+          ],
+          "partIds": [
+            "controller",
+            "disc-drive",
+            "storage",
+            "power-supply",
+            "cooling-fan"
+          ],
+          "specificationIds": [
+            "storage_gb",
+            "resolution",
+            "disc_drive"
+          ],
+          "specifications": [
+            "Storage",
+            "Resolution",
+            "Disc drive"
+          ],
+          "keySpecifications": [
+            "Storage",
+            "Resolution",
+            "Disc drive"
+          ],
+          "recurringService": true,
+          "typicalService": "Dust cleaning yearly"
+        },
+        {
+          "id": "projector",
+          "name": "Projector",
+          "aliases": [
+            "home projector"
+          ],
+          "image": "/catalog/entertainment/projector.svg",
+          "parts": [
+            "Lamp or light source",
+            "Remote",
+            "Lens"
+          ],
+          "partIds": [
+            "lamp-or-light-source",
+            "remote",
+            "lens"
+          ],
+          "specificationIds": [
+            "resolution",
+            "brightness_lumens",
+            "light_source",
+            "throw_type"
+          ],
+          "specifications": [
+            "Resolution",
+            "Brightness",
+            "Light source",
+            "Throw type"
+          ],
+          "keySpecifications": [
+            "Resolution",
+            "Brightness",
+            "Light source",
+            "Throw type"
+          ],
+          "recurringService": true,
+          "typicalService": "Lamp per hours used"
+        }
+      ]
+    },
+    {
+      "id": "kitchen-large",
+      "name": "Large kitchen appliances",
+      "image": "/catalog/kitchen-large/category.svg",
+      "color": {
+        "background": "#dcfce7",
+        "ink": "#15803d"
+      },
+      "products": [
+        {
+          "id": "refrigerator",
+          "name": "Refrigerator",
+          "aliases": [
+            "fridge"
+          ],
+          "image": "/catalog/kitchen-large/refrigerator.svg",
+          "parts": [
+            "Compressor",
+            "Thermostat",
+            "Door gasket",
+            "Defrost heater",
+            "Fan motor",
+            "Water filter"
+          ],
+          "partIds": [
+            "compressor",
+            "thermostat",
+            "door-gasket",
+            "defrost-heater",
+            "fan-motor",
+            "water-filter"
+          ],
+          "specificationIds": [
+            "capacity_l",
+            "door_type",
+            "defrost_type",
+            "energy_star_rating",
+            "inverter_compressor",
+            "convertible"
+          ],
+          "specifications": [
+            "Capacity",
+            "Door type",
+            "Defrost",
+            "BEE star rating",
+            "Inverter technology",
+            "Convertible"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Door type",
+            "Defrost",
+            "BEE star rating"
+          ],
+          "recurringService": true,
+          "typicalService": "Gasket and coil cleaning yearly"
+        },
+        {
+          "id": "microwave",
+          "name": "Microwave oven",
+          "aliases": [
+            "microwave"
+          ],
+          "image": "/catalog/kitchen-large/microwave.svg",
+          "parts": [
+            "Magnetron",
+            "Turntable motor",
+            "Door switch",
+            "Control panel"
+          ],
+          "partIds": [
+            "magnetron",
+            "turntable-motor",
+            "door-switch",
+            "control-panel"
+          ],
+          "specificationIds": [
+            "capacity_l",
+            "microwave_type",
+            "power_w",
+            "auto_cook_menus"
+          ],
+          "specifications": [
+            "Capacity",
+            "Microwave type",
+            "Power",
+            "Auto cook menus"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Microwave type",
+            "Power",
+            "Auto cook menus"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "otg",
+          "name": "Oven toaster grill",
+          "aliases": [
+            "OTG",
+            "oven"
+          ],
+          "image": "/catalog/kitchen-large/otg.svg",
+          "parts": [
+            "Heating element",
+            "Thermostat",
+            "Timer"
+          ],
+          "partIds": [
+            "heating-element",
+            "thermostat",
+            "timer"
+          ],
+          "specificationIds": [
+            "capacity_l",
+            "power_w",
+            "rotisserie",
+            "convection"
+          ],
+          "specifications": [
+            "Capacity",
+            "Power",
+            "Rotisserie",
+            "Convection"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Power",
+            "Rotisserie",
+            "Convection"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "dishwasher",
+          "name": "Dishwasher",
+          "aliases": [],
+          "image": "/catalog/kitchen-large/dishwasher.svg",
+          "parts": [
+            "Pump",
+            "Heater",
+            "Spray arms",
+            "Filter",
+            "Door seal"
+          ],
+          "partIds": [
+            "pump",
+            "heater",
+            "spray-arms",
+            "filter",
+            "door-seal"
+          ],
+          "specificationIds": [
+            "place_settings",
+            "wash_programs",
+            "energy_star_rating",
+            "hot_water"
+          ],
+          "specifications": [
+            "Place settings",
+            "Wash programs",
+            "BEE star rating",
+            "Hot water"
+          ],
+          "keySpecifications": [
+            "Place settings",
+            "Wash programs",
+            "BEE star rating",
+            "Hot water"
+          ],
+          "recurringService": true,
+          "typicalService": "Filter cleaning monthly"
+        },
+        {
+          "id": "chimney",
+          "name": "Kitchen chimney",
+          "aliases": [
+            "chimney",
+            "exhaust hood"
+          ],
+          "image": "/catalog/kitchen-large/chimney.svg",
+          "parts": [
+            "Motor",
+            "Filter",
+            "Lights",
+            "Control panel"
+          ],
+          "partIds": [
+            "motor",
+            "filter",
+            "lights",
+            "control-panel"
+          ],
+          "specificationIds": [
+            "suction_m3h",
+            "width_cm",
+            "filter_type",
+            "auto_clean"
+          ],
+          "specifications": [
+            "Suction",
+            "Width",
+            "Filter type",
+            "Auto clean"
+          ],
+          "keySpecifications": [
+            "Suction",
+            "Width",
+            "Filter type",
+            "Auto clean"
+          ],
+          "recurringService": true,
+          "typicalService": "Filter clean monthly; deep service yearly"
+        },
+        {
+          "id": "gas-stove",
+          "name": "Gas stove",
+          "aliases": [
+            "stove",
+            "hob",
+            "cooktop"
+          ],
+          "image": "/catalog/kitchen-large/gas-stove.svg",
+          "parts": [
+            "Burners",
+            "Knobs",
+            "Ignition",
+            "Gas hose",
+            "Regulator"
+          ],
+          "partIds": [
+            "burners",
+            "knobs",
+            "ignition",
+            "gas-hose",
+            "regulator"
+          ],
+          "specificationIds": [
+            "burners",
+            "top_material",
+            "auto_ignition",
+            "hob_type"
+          ],
+          "specifications": [
+            "Burners",
+            "Top material",
+            "Auto ignition",
+            "Hob type"
+          ],
+          "keySpecifications": [
+            "Burners",
+            "Top material",
+            "Auto ignition",
+            "Hob type"
+          ],
+          "recurringService": true,
+          "typicalService": "Hose and regulator check yearly; hose replaced every 2 years"
+        },
+        {
+          "id": "induction",
+          "name": "Induction cooktop",
+          "aliases": [
+            "induction stove",
+            "induction"
+          ],
+          "image": "/catalog/kitchen-large/induction.svg",
+          "parts": [
+            "Coil",
+            "Control board",
+            "Glass top",
+            "Fan"
+          ],
+          "partIds": [
+            "coil",
+            "control-board",
+            "glass-top",
+            "fan"
+          ],
+          "specificationIds": [
+            "power_w",
+            "preset_menus",
+            "glass_type"
+          ],
+          "specifications": [
+            "Power",
+            "Preset menus",
+            "Glass type"
+          ],
+          "keySpecifications": [
+            "Power",
+            "Preset menus",
+            "Glass type"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        }
+      ]
+    },
+    {
+      "id": "kitchen-small",
+      "name": "Small kitchen appliances",
+      "image": "/catalog/kitchen-small/category.svg",
+      "color": {
+        "background": "#ffedd5",
+        "ink": "#c2410c"
+      },
+      "products": [
+        {
+          "id": "mixer-grinder",
+          "name": "Mixer grinder",
+          "aliases": [
+            "mixie",
+            "mixer",
+            "juicer mixer",
+            "grinder"
+          ],
+          "image": "/catalog/kitchen-small/mixer-grinder.svg",
+          "parts": [
+            "Motor",
+            "Jars",
+            "Blades",
+            "Coupler"
+          ],
+          "partIds": [
+            "motor",
+            "jars",
+            "blades",
+            "coupler"
+          ],
+          "specificationIds": [
+            "power_w",
+            "jars",
+            "speed_settings"
+          ],
+          "specifications": [
+            "Power",
+            "Jars",
+            "Speed settings"
+          ],
+          "keySpecifications": [
+            "Power",
+            "Jars",
+            "Speed settings"
+          ],
+          "recurringService": false,
+          "typicalService": "Coupler and blades as needed"
+        },
+        {
+          "id": "wet-grinder",
+          "name": "Wet grinder",
+          "aliases": [
+            "grinder",
+            "table-top grinder",
+            "ural"
+          ],
+          "image": "/catalog/kitchen-small/wet-grinder.svg",
+          "parts": [
+            "Motor",
+            "Belt",
+            "Grinding stones/roller",
+            "Drum"
+          ],
+          "partIds": [
+            "motor",
+            "belt",
+            "grinding-stones-roller",
+            "drum"
+          ],
+          "specificationIds": [
+            "capacity_l",
+            "power_w",
+            "grinder_type"
+          ],
+          "specifications": [
+            "Capacity",
+            "Power",
+            "Grinder type"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Power",
+            "Grinder type"
+          ],
+          "recurringService": false,
+          "typicalService": "Belt as needed"
+        },
+        {
+          "id": "juicer",
+          "name": "Juicer",
+          "aliases": [
+            "cold press"
+          ],
+          "image": "/catalog/kitchen-small/juicer.svg",
+          "parts": [
+            "Motor",
+            "Mesh filter",
+            "Jar"
+          ],
+          "partIds": [
+            "motor",
+            "mesh-filter",
+            "jar"
+          ],
+          "specificationIds": [
+            "power_w",
+            "juicer_type"
+          ],
+          "specifications": [
+            "Power",
+            "Juicer type"
+          ],
+          "keySpecifications": [
+            "Power",
+            "Juicer type"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "kettle",
+          "name": "Electric kettle",
+          "aliases": [
+            "kettle"
+          ],
+          "image": "/catalog/kitchen-small/kettle.svg",
+          "parts": [
+            "Heating element",
+            "Thermostat",
+            "Base"
+          ],
+          "partIds": [
+            "heating-element",
+            "thermostat",
+            "base"
+          ],
+          "specificationIds": [
+            "capacity_l",
+            "power_w",
+            "body_material"
+          ],
+          "specifications": [
+            "Capacity",
+            "Power",
+            "Body material"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Power",
+            "Body material"
+          ],
+          "recurringService": true,
+          "typicalService": "Descaling monthly"
+        },
+        {
+          "id": "pressure-cooker",
+          "name": "Pressure cooker",
+          "aliases": [
+            "cooker",
+            "kukkar"
+          ],
+          "image": "/catalog/kitchen-small/pressure-cooker.svg",
+          "parts": [
+            "Gasket",
+            "Safety valve",
+            "Whistle/weight",
+            "Handle"
+          ],
+          "partIds": [
+            "gasket",
+            "safety-valve",
+            "whistle-weight",
+            "handle"
+          ],
+          "specificationIds": [
+            "capacity_l",
+            "material",
+            "induction_compatible"
+          ],
+          "specifications": [
+            "Capacity",
+            "Material",
+            "Induction compatible"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Material",
+            "Induction compatible"
+          ],
+          "recurringService": true,
+          "typicalService": "Gasket every 6–12 months"
+        },
+        {
+          "id": "rice-cooker",
+          "name": "Rice cooker",
+          "aliases": [
+            "electric cooker"
+          ],
+          "image": "/catalog/kitchen-small/rice-cooker.svg",
+          "parts": [
+            "Heating plate",
+            "Inner pot",
+            "Thermostat"
+          ],
+          "partIds": [
+            "heating-plate",
+            "inner-pot",
+            "thermostat"
+          ],
+          "specificationIds": [
+            "capacity_l",
+            "power_w",
+            "keep_warm"
+          ],
+          "specifications": [
+            "Capacity",
+            "Power",
+            "Keep warm"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Power",
+            "Keep warm"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "air-fryer",
+          "name": "Air fryer",
+          "aliases": [],
+          "image": "/catalog/kitchen-small/air-fryer.svg",
+          "parts": [
+            "Heating element",
+            "Fan",
+            "Basket"
+          ],
+          "partIds": [
+            "heating-element",
+            "fan",
+            "basket"
+          ],
+          "specificationIds": [
+            "capacity_l",
+            "power_w",
+            "presets"
+          ],
+          "specifications": [
+            "Capacity",
+            "Power",
+            "Presets"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Power",
+            "Presets"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "toaster",
+          "name": "Toaster",
+          "aliases": [
+            "sandwich maker",
+            "pop-up toaster"
+          ],
+          "image": "/catalog/kitchen-small/toaster.svg",
+          "parts": [
+            "Heating element",
+            "Plates",
+            "Timer"
+          ],
+          "partIds": [
+            "heating-element",
+            "plates",
+            "timer"
+          ],
+          "specificationIds": [
+            "power_w",
+            "slots"
+          ],
+          "specifications": [
+            "Power",
+            "Slots"
+          ],
+          "keySpecifications": [
+            "Power",
+            "Slots"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "coffee-maker",
+          "name": "Coffee maker",
+          "aliases": [
+            "espresso machine",
+            "coffee machine"
+          ],
+          "image": "/catalog/kitchen-small/coffee-maker.svg",
+          "parts": [
+            "Pump",
+            "Heater",
+            "Grinder",
+            "Gaskets"
+          ],
+          "partIds": [
+            "pump",
+            "heater",
+            "grinder",
+            "gaskets"
+          ],
+          "specificationIds": [
+            "machine_type",
+            "capacity_cups",
+            "pressure_bar"
+          ],
+          "specifications": [
+            "Machine type",
+            "Capacity cups",
+            "Pressure"
+          ],
+          "keySpecifications": [
+            "Machine type",
+            "Capacity cups",
+            "Pressure"
+          ],
+          "recurringService": true,
+          "typicalService": "Descaling monthly"
+        },
+        {
+          "id": "food-processor",
+          "name": "Food processor",
+          "aliases": [
+            "hand blender",
+            "chopper"
+          ],
+          "image": "/catalog/kitchen-small/food-processor.svg",
+          "parts": [
+            "Motor",
+            "Blades",
+            "Bowl"
+          ],
+          "partIds": [
+            "motor",
+            "blades",
+            "bowl"
+          ],
+          "specificationIds": [
+            "power_w",
+            "attachments"
+          ],
+          "specifications": [
+            "Power",
+            "Attachments"
+          ],
+          "keySpecifications": [
+            "Power",
+            "Attachments"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water & plumbing",
+      "image": "/catalog/water/category.svg",
+      "color": {
+        "background": "#dbeafe",
+        "ink": "#1d4ed8"
+      },
+      "products": [
+        {
+          "id": "water-purifier",
+          "name": "Water purifier",
+          "aliases": [
+            "RO",
+            "RO purifier",
+            "Aquaguard",
+            "purifier"
+          ],
+          "image": "/catalog/water/water-purifier.svg",
+          "parts": [
+            "RO membrane",
+            "Sediment filter",
+            "Carbon filter",
+            "UV lamp",
+            "Booster pump",
+            "Storage tank"
+          ],
+          "partIds": [
+            "ro-membrane",
+            "sediment-filter",
+            "carbon-filter",
+            "uv-lamp",
+            "booster-pump",
+            "storage-tank"
+          ],
+          "specificationIds": [
+            "purification_type",
+            "capacity_l",
+            "purification_rate_lph",
+            "tds_controller",
+            "storage_tank_l"
+          ],
+          "specifications": [
+            "Purification",
+            "Capacity",
+            "Purification rate",
+            "TDS controller",
+            "Storage tank"
+          ],
+          "keySpecifications": [
+            "Purification",
+            "Capacity",
+            "Purification rate",
+            "TDS controller"
+          ],
+          "recurringService": true,
+          "typicalService": "Filters every 6–12 months; membrane every 1–2 years"
+        },
+        {
+          "id": "water-dispenser",
+          "name": "Water dispenser",
+          "aliases": [
+            "dispenser"
+          ],
+          "image": "/catalog/water/water-dispenser.svg",
+          "parts": [
+            "Compressor",
+            "Heater",
+            "Taps"
+          ],
+          "partIds": [
+            "compressor",
+            "heater",
+            "taps"
+          ],
+          "specificationIds": [
+            "dispensing_type",
+            "cooling_capacity_lph",
+            "storage_l"
+          ],
+          "specifications": [
+            "Dispensing type",
+            "Cooling capacity",
+            "Storage"
+          ],
+          "keySpecifications": [
+            "Dispensing type",
+            "Cooling capacity",
+            "Storage"
+          ],
+          "recurringService": true,
+          "typicalService": "Cleaning every 3 months"
+        },
+        {
+          "id": "geyser",
+          "name": "Geyser",
+          "aliases": [
+            "water heater"
+          ],
+          "image": "/catalog/water/geyser.svg",
+          "parts": [
+            "Heating element",
+            "Thermostat",
+            "Inner tank",
+            "Anode rod",
+            "Safety valve"
+          ],
+          "partIds": [
+            "heating-element",
+            "thermostat",
+            "inner-tank",
+            "anode-rod",
+            "safety-valve"
+          ],
+          "specificationIds": [
+            "capacity_l",
+            "geyser_type",
+            "power_w",
+            "energy_star_rating",
+            "tank_material"
+          ],
+          "specifications": [
+            "Capacity",
+            "Geyser type",
+            "Power",
+            "BEE star rating",
+            "Tank material"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Geyser type",
+            "Power",
+            "BEE star rating"
+          ],
+          "recurringService": true,
+          "typicalService": "Descaling and anode check yearly"
+        },
+        {
+          "id": "water-pump",
+          "name": "Water pump",
+          "aliases": [
+            "water motor",
+            "borewell pump",
+            "submersible",
+            "monoblock",
+            "pressure pump"
+          ],
+          "image": "/catalog/water/water-pump.svg",
+          "parts": [
+            "Motor",
+            "Impeller",
+            "Capacitor",
+            "Pressure switch"
+          ],
+          "partIds": [
+            "motor",
+            "impeller",
+            "capacitor",
+            "pressure-switch"
+          ],
+          "specificationIds": [
+            "pump_type",
+            "power_hp",
+            "head_m",
+            "flow_lpm",
+            "phase"
+          ],
+          "specifications": [
+            "Pump type",
+            "Power",
+            "Head",
+            "Flow",
+            "Phase"
+          ],
+          "keySpecifications": [
+            "Pump type",
+            "Power",
+            "Head",
+            "Flow"
+          ],
+          "recurringService": true,
+          "typicalService": "Service yearly"
+        },
+        {
+          "id": "water-softener",
+          "name": "Water softener",
+          "aliases": [
+            "softener"
+          ],
+          "image": "/catalog/water/water-softener.svg",
+          "parts": [
+            "Resin",
+            "Valve",
+            "Salt tank"
+          ],
+          "partIds": [
+            "resin",
+            "valve",
+            "salt-tank"
+          ],
+          "specificationIds": [
+            "capacity_l",
+            "flow_rate_lph"
+          ],
+          "specifications": [
+            "Capacity",
+            "Flow rate"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Flow rate"
+          ],
+          "recurringService": true,
+          "typicalService": "Salt refill monthly"
+        },
+        {
+          "id": "water-tank",
+          "name": "Water tank",
+          "aliases": [
+            "Sintex",
+            "overhead tank",
+            "sump"
+          ],
+          "image": "/catalog/water/water-tank.svg",
+          "parts": [
+            "Lid",
+            "Float valve",
+            "Outlet"
+          ],
+          "partIds": [
+            "lid",
+            "float-valve",
+            "outlet"
+          ],
+          "specificationIds": [
+            "capacity_l",
+            "material",
+            "layers"
+          ],
+          "specifications": [
+            "Capacity",
+            "Material",
+            "Layers"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Material",
+            "Layers"
+          ],
+          "recurringService": true,
+          "typicalService": "Cleaning every 6 months"
+        }
+      ]
+    },
+    {
+      "id": "cooling-heating",
+      "name": "Cooling, heating & air",
+      "image": "/catalog/cooling-heating/category.svg",
+      "color": {
+        "background": "#cffafe",
+        "ink": "#0e7490"
+      },
+      "products": [
+        {
+          "id": "split-ac",
+          "name": "Split air conditioner",
+          "aliases": [
+            "AC",
+            "split AC",
+            "air conditioner",
+            "air conditioning"
+          ],
+          "image": "/catalog/cooling-heating/split-ac.svg",
+          "parts": [
+            "Compressor",
+            "PCB",
+            "Indoor fan motor",
+            "Outdoor fan motor",
+            "Gas refill",
+            "Condenser coil",
+            "Remote",
+            "Stabilizer"
+          ],
+          "partIds": [
+            "compressor",
+            "pcb",
+            "indoor-fan-motor",
+            "outdoor-fan-motor",
+            "gas-refill",
+            "condenser-coil",
+            "remote",
+            "stabilizer"
+          ],
+          "specificationIds": [
+            "capacity_ton",
+            "energy_star_rating",
+            "inverter",
+            "condenser_coil",
+            "refrigerant",
+            "hot_cold"
+          ],
+          "specifications": [
+            "Capacity",
+            "BEE star rating",
+            "Inverter technology",
+            "Condenser coil",
+            "Refrigerant",
+            "Hot cold"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "BEE star rating",
+            "Inverter technology",
+            "Condenser coil"
+          ],
+          "recurringService": true,
+          "typicalService": "Service every 6 months (before summer); gas check yearly"
+        },
+        {
+          "id": "window-ac",
+          "name": "Window air conditioner",
+          "aliases": [
+            "window AC"
+          ],
+          "image": "/catalog/cooling-heating/window-ac.svg",
+          "parts": [
+            "Compressor",
+            "Fan motor",
+            "PCB",
+            "Gas refill",
+            "Filter"
+          ],
+          "partIds": [
+            "compressor",
+            "fan-motor",
+            "pcb",
+            "gas-refill",
+            "filter"
+          ],
+          "specificationIds": [
+            "capacity_ton",
+            "energy_star_rating",
+            "inverter",
+            "condenser_coil",
+            "refrigerant"
+          ],
+          "specifications": [
+            "Capacity",
+            "BEE star rating",
+            "Inverter technology",
+            "Condenser coil",
+            "Refrigerant"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "BEE star rating",
+            "Inverter technology",
+            "Condenser coil"
+          ],
+          "recurringService": true,
+          "typicalService": "Service every 6 months"
+        },
+        {
+          "id": "air-cooler",
+          "name": "Air cooler",
+          "aliases": [
+            "cooler",
+            "desert cooler"
+          ],
+          "image": "/catalog/cooling-heating/air-cooler.svg",
+          "parts": [
+            "Pump",
+            "Fan motor",
+            "Cooling pads",
+            "Water tank"
+          ],
+          "partIds": [
+            "pump",
+            "fan-motor",
+            "cooling-pads",
+            "water-tank"
+          ],
+          "specificationIds": [
+            "tank_l",
+            "cooler_type",
+            "air_throw_ft",
+            "power_w"
+          ],
+          "specifications": [
+            "Tank",
+            "Cooler type",
+            "Air throw",
+            "Power"
+          ],
+          "keySpecifications": [
+            "Tank",
+            "Cooler type",
+            "Air throw",
+            "Power"
+          ],
+          "recurringService": true,
+          "typicalService": "Pads every season; clean tank monthly in use"
+        },
+        {
+          "id": "ceiling-fan",
+          "name": "Ceiling fan",
+          "aliases": [
+            "fan",
+            "pankha"
+          ],
+          "image": "/catalog/cooling-heating/ceiling-fan.svg",
+          "parts": [
+            "Motor",
+            "Capacitor",
+            "Regulator",
+            "Blades",
+            "Remote"
+          ],
+          "partIds": [
+            "motor",
+            "capacitor",
+            "regulator",
+            "blades",
+            "remote"
+          ],
+          "specificationIds": [
+            "sweep_mm",
+            "motor_type",
+            "speed_rpm",
+            "power_w",
+            "energy_star_rating",
+            "remote"
+          ],
+          "specifications": [
+            "Sweep",
+            "Motor type",
+            "Speed",
+            "Power",
+            "BEE star rating",
+            "Remote"
+          ],
+          "keySpecifications": [
+            "Sweep",
+            "Motor type",
+            "Speed",
+            "Power"
+          ],
+          "recurringService": true,
+          "typicalService": "Capacitor as needed; cleaning every 3 months"
+        },
+        {
+          "id": "pedestal-fan",
+          "name": "Pedestal fan",
+          "aliases": [
+            "table fan",
+            "wall fan",
+            "tower fan",
+            "table"
+          ],
+          "image": "/catalog/cooling-heating/pedestal-fan.svg",
+          "parts": [
+            "Motor",
+            "Capacitor",
+            "Blades",
+            "Oscillation gear"
+          ],
+          "partIds": [
+            "motor",
+            "capacitor",
+            "blades",
+            "oscillation-gear"
+          ],
+          "specificationIds": [
+            "fan_type",
+            "sweep_mm",
+            "power_w"
+          ],
+          "specifications": [
+            "Fan type",
+            "Sweep",
+            "Power"
+          ],
+          "keySpecifications": [
+            "Fan type",
+            "Sweep",
+            "Power"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "exhaust-fan",
+          "name": "Exhaust fan",
+          "aliases": [
+            "ventilation fan"
+          ],
+          "image": "/catalog/cooling-heating/exhaust-fan.svg",
+          "parts": [
+            "Motor",
+            "Blades"
+          ],
+          "partIds": [
+            "motor",
+            "blades"
+          ],
+          "specificationIds": [
+            "sweep_mm",
+            "power_w"
+          ],
+          "specifications": [
+            "Sweep",
+            "Power"
+          ],
+          "keySpecifications": [
+            "Sweep",
+            "Power"
+          ],
+          "recurringService": true,
+          "typicalService": "Cleaning every 3 months"
+        },
+        {
+          "id": "room-heater",
+          "name": "Room heater",
+          "aliases": [
+            "heater",
+            "oil heater",
+            "blower"
+          ],
+          "image": "/catalog/cooling-heating/room-heater.svg",
+          "parts": [
+            "Heating element",
+            "Thermostat",
+            "Fan"
+          ],
+          "partIds": [
+            "heating-element",
+            "thermostat",
+            "fan"
+          ],
+          "specificationIds": [
+            "heater_type",
+            "power_w",
+            "fins"
+          ],
+          "specifications": [
+            "Heater type",
+            "Power",
+            "Fins"
+          ],
+          "keySpecifications": [
+            "Heater type",
+            "Power",
+            "Fins"
+          ],
+          "recurringService": true,
+          "typicalService": "Before winter"
+        },
+        {
+          "id": "air-purifier",
+          "name": "Air purifier",
+          "aliases": [],
+          "image": "/catalog/cooling-heating/air-purifier.svg",
+          "parts": [
+            "HEPA filter",
+            "Carbon filter",
+            "Pre-filter",
+            "Fan motor"
+          ],
+          "partIds": [
+            "hepa-filter",
+            "carbon-filter",
+            "pre-filter",
+            "fan-motor"
+          ],
+          "specificationIds": [
+            "cadr_m3h",
+            "coverage_sqft",
+            "filter_type",
+            "smart"
+          ],
+          "specifications": [
+            "CADR",
+            "Coverage",
+            "Filter type",
+            "Smart"
+          ],
+          "keySpecifications": [
+            "CADR",
+            "Coverage",
+            "Filter type",
+            "Smart"
+          ],
+          "recurringService": true,
+          "typicalService": "HEPA every 6–12 months"
+        },
+        {
+          "id": "dehumidifier",
+          "name": "Dehumidifier",
+          "aliases": [],
+          "image": "/catalog/cooling-heating/dehumidifier.svg",
+          "parts": [
+            "Compressor",
+            "Tank",
+            "Filter"
+          ],
+          "partIds": [
+            "compressor",
+            "tank",
+            "filter"
+          ],
+          "specificationIds": [
+            "capacity_l_per_day",
+            "tank_l"
+          ],
+          "specifications": [
+            "Capacity l per day",
+            "Tank"
+          ],
+          "keySpecifications": [
+            "Capacity l per day",
+            "Tank"
+          ],
+          "recurringService": true,
+          "typicalService": "Filter cleaning monthly"
+        }
+      ]
+    },
+    {
+      "id": "laundry-cleaning",
+      "name": "Laundry & cleaning",
+      "image": "/catalog/laundry-cleaning/category.svg",
+      "color": {
+        "background": "#ede9fe",
+        "ink": "#6d28d9"
+      },
+      "products": [
+        {
+          "id": "washing-machine",
+          "name": "Washing machine",
+          "aliases": [
+            "washer"
+          ],
+          "image": "/catalog/laundry-cleaning/washing-machine.svg",
+          "parts": [
+            "Motor",
+            "Drum",
+            "PCB",
+            "Drain pump",
+            "Inlet valve",
+            "Door gasket",
+            "Belt"
+          ],
+          "partIds": [
+            "motor",
+            "drum",
+            "pcb",
+            "drain-pump",
+            "inlet-valve",
+            "door-gasket",
+            "belt"
+          ],
+          "specificationIds": [
+            "capacity_kg",
+            "load_type",
+            "automation",
+            "energy_star_rating",
+            "rpm",
+            "inverter_motor",
+            "inbuilt_heater",
+            "wash_programs"
+          ],
+          "specifications": [
+            "Capacity",
+            "Load type",
+            "Automation",
+            "BEE star rating",
+            "Spin speed",
+            "Inverter technology",
+            "Inbuilt heater",
+            "Wash programs"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Load type",
+            "Automation",
+            "BEE star rating"
+          ],
+          "recurringService": true,
+          "typicalService": "Tub clean monthly; service yearly"
+        },
+        {
+          "id": "dryer",
+          "name": "Clothes dryer",
+          "aliases": [
+            "tumble dryer"
+          ],
+          "image": "/catalog/laundry-cleaning/dryer.svg",
+          "parts": [
+            "Heater",
+            "Belt",
+            "Drum",
+            "Lint filter"
+          ],
+          "partIds": [
+            "heater",
+            "belt",
+            "drum",
+            "lint-filter"
+          ],
+          "specificationIds": [
+            "capacity_kg",
+            "dryer_type",
+            "energy_star_rating"
+          ],
+          "specifications": [
+            "Capacity",
+            "Dryer type",
+            "BEE star rating"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Dryer type",
+            "BEE star rating"
+          ],
+          "recurringService": true,
+          "typicalService": "Lint filter every use"
+        },
+        {
+          "id": "vacuum-cleaner",
+          "name": "Vacuum cleaner",
+          "aliases": [
+            "vacuum"
+          ],
+          "image": "/catalog/laundry-cleaning/vacuum-cleaner.svg",
+          "parts": [
+            "Motor",
+            "Filter",
+            "Dust bag",
+            "Brushes",
+            "Battery"
+          ],
+          "partIds": [
+            "motor",
+            "filter",
+            "dust-bag",
+            "brushes",
+            "battery"
+          ],
+          "specificationIds": [
+            "vacuum_type",
+            "power_w",
+            "suction_pa",
+            "battery_mah",
+            "dust_capacity_l"
+          ],
+          "specifications": [
+            "Vacuum type",
+            "Power",
+            "Suction",
+            "Battery capacity",
+            "Dust capacity"
+          ],
+          "keySpecifications": [
+            "Vacuum type",
+            "Power",
+            "Suction",
+            "Battery capacity"
+          ],
+          "recurringService": true,
+          "typicalService": "Filter every 3–6 months"
+        },
+        {
+          "id": "robot-vacuum",
+          "name": "Robot vacuum",
+          "aliases": [
+            "robot cleaner",
+            "robo mop"
+          ],
+          "image": "/catalog/laundry-cleaning/robot-vacuum.svg",
+          "parts": [
+            "Battery",
+            "Side brushes",
+            "Main brush",
+            "Filter",
+            "Mop pad",
+            "Wheels"
+          ],
+          "partIds": [
+            "battery",
+            "side-brushes",
+            "main-brush",
+            "filter",
+            "mop-pad",
+            "wheels"
+          ],
+          "specificationIds": [
+            "suction_pa",
+            "battery_mah",
+            "mopping",
+            "mapping",
+            "dock_type"
+          ],
+          "specifications": [
+            "Suction",
+            "Battery capacity",
+            "Mopping",
+            "Mapping",
+            "Dock type"
+          ],
+          "keySpecifications": [
+            "Suction",
+            "Battery capacity",
+            "Mopping",
+            "Mapping"
+          ],
+          "recurringService": true,
+          "typicalService": "Brushes and filter every 3–6 months"
+        },
+        {
+          "id": "iron",
+          "name": "Iron",
+          "aliases": [
+            "steam iron",
+            "dry iron"
+          ],
+          "image": "/catalog/laundry-cleaning/iron.svg",
+          "parts": [
+            "Soleplate",
+            "Heating element",
+            "Thermostat",
+            "Cord"
+          ],
+          "partIds": [
+            "soleplate",
+            "heating-element",
+            "thermostat",
+            "cord"
+          ],
+          "specificationIds": [
+            "iron_type",
+            "power_w",
+            "soleplate"
+          ],
+          "specifications": [
+            "Iron type",
+            "Power",
+            "Soleplate"
+          ],
+          "keySpecifications": [
+            "Iron type",
+            "Power",
+            "Soleplate"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "garment-steamer",
+          "name": "Garment steamer",
+          "aliases": [
+            "steamer"
+          ],
+          "image": "/catalog/laundry-cleaning/garment-steamer.svg",
+          "parts": [
+            "Heater",
+            "Water tank",
+            "Hose"
+          ],
+          "partIds": [
+            "heater",
+            "water-tank",
+            "hose"
+          ],
+          "specificationIds": [
+            "power_w",
+            "tank_ml"
+          ],
+          "specifications": [
+            "Power",
+            "Tank"
+          ],
+          "keySpecifications": [
+            "Power",
+            "Tank"
+          ],
+          "recurringService": true,
+          "typicalService": "Descaling monthly"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "name": "Power & backup",
+      "image": "/catalog/power/category.svg",
+      "color": {
+        "background": "#fef9c3",
+        "ink": "#a16207"
+      },
+      "products": [
+        {
+          "id": "inverter",
+          "name": "Home inverter",
+          "aliases": [
+            "inverter",
+            "power backup"
+          ],
+          "image": "/catalog/power/inverter.svg",
+          "parts": [
+            "Inverter unit",
+            "Battery",
+            "PCB",
+            "Cooling fan"
+          ],
+          "partIds": [
+            "inverter-unit",
+            "battery",
+            "pcb",
+            "cooling-fan"
+          ],
+          "specificationIds": [
+            "capacity_va",
+            "waveform",
+            "battery_count"
+          ],
+          "specifications": [
+            "Capacity",
+            "Waveform",
+            "Battery count"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Waveform",
+            "Battery count"
+          ],
+          "recurringService": true,
+          "typicalService": "Check every 6 months"
+        },
+        {
+          "id": "inverter-battery",
+          "name": "Inverter battery",
+          "aliases": [
+            "tubular battery"
+          ],
+          "image": "/catalog/power/inverter-battery.svg",
+          "parts": [
+            "Battery",
+            "Terminals"
+          ],
+          "partIds": [
+            "battery",
+            "terminals"
+          ],
+          "specificationIds": [
+            "capacity_ah",
+            "battery_type",
+            "warranty_months"
+          ],
+          "specifications": [
+            "Capacity",
+            "Battery type",
+            "Warranty period"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Battery type",
+            "Warranty period"
+          ],
+          "recurringService": true,
+          "typicalService": "Distilled water top-up every 1–3 months (flooded)"
+        },
+        {
+          "id": "stabilizer",
+          "name": "Voltage stabilizer",
+          "aliases": [
+            "stabilizer"
+          ],
+          "image": "/catalog/power/stabilizer.svg",
+          "parts": [
+            "Relay",
+            "Transformer",
+            "PCB"
+          ],
+          "partIds": [
+            "relay",
+            "transformer",
+            "pcb"
+          ],
+          "specificationIds": [
+            "capacity_va",
+            "working_range_v",
+            "for_appliance"
+          ],
+          "specifications": [
+            "Capacity",
+            "Working range",
+            "For appliance"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Working range",
+            "For appliance"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "solar-system",
+          "name": "Rooftop solar system",
+          "aliases": [
+            "solar",
+            "solar panels",
+            "solar power system",
+            "solar system"
+          ],
+          "image": "/catalog/power/solar-system.svg",
+          "parts": [
+            "Panels",
+            "Inverter",
+            "Battery",
+            "Mounting"
+          ],
+          "partIds": [
+            "panels",
+            "inverter",
+            "battery",
+            "mounting"
+          ],
+          "specificationIds": [
+            "capacity_kw",
+            "panel_type",
+            "grid_type",
+            "inverter_kw",
+            "battery_kwh"
+          ],
+          "specifications": [
+            "Capacity",
+            "Panel type",
+            "Grid type",
+            "Inverter",
+            "Battery"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Panel type",
+            "Grid type",
+            "Inverter"
+          ],
+          "recurringService": true,
+          "typicalService": "Panel cleaning monthly; service yearly"
+        },
+        {
+          "id": "generator",
+          "name": "Generator",
+          "aliases": [
+            "genset"
+          ],
+          "image": "/catalog/power/generator.svg",
+          "parts": [
+            "Engine",
+            "Alternator",
+            "Battery",
+            "Spark plug",
+            "Air filter"
+          ],
+          "partIds": [
+            "engine",
+            "alternator",
+            "battery",
+            "spark-plug",
+            "air-filter"
+          ],
+          "specificationIds": [
+            "capacity_kva",
+            "fuel_type",
+            "start_type"
+          ],
+          "specifications": [
+            "Capacity",
+            "Fuel",
+            "Start type"
+          ],
+          "keySpecifications": [
+            "Capacity",
+            "Fuel",
+            "Start type"
+          ],
+          "recurringService": true,
+          "typicalService": "Oil and filter every 100–250 hours"
+        },
+        {
+          "id": "ev-charger",
+          "name": "EV charger",
+          "aliases": [
+            "home charger",
+            "wall box"
+          ],
+          "image": "/catalog/power/ev-charger.svg",
+          "parts": [
+            "Charging cable",
+            "Connector",
+            "Control board"
+          ],
+          "partIds": [
+            "charging-cable",
+            "connector",
+            "control-board"
+          ],
+          "specificationIds": [
+            "power_kw",
+            "connector_type",
+            "phase"
+          ],
+          "specifications": [
+            "Power",
+            "Connector type",
+            "Phase"
+          ],
+          "keySpecifications": [
+            "Power",
+            "Connector type",
+            "Phase"
+          ],
+          "recurringService": true,
+          "typicalService": "Yearly check"
+        }
+      ]
+    },
+    {
+      "id": "vehicles",
+      "name": "Vehicles",
+      "image": "/catalog/vehicles/category.svg",
+      "color": {
+        "background": "#ffe4e6",
+        "ink": "#be123c"
+      },
+      "products": [
+        {
+          "id": "car",
+          "name": "Car",
+          "aliases": [
+            "four-wheeler",
+            "vandi"
+          ],
+          "image": "/catalog/vehicles/car.svg",
+          "parts": [
+            "Engine",
+            "Battery",
+            "Tyres",
+            "Brake pads",
+            "Clutch",
+            "AC compressor",
+            "Wiper blades",
+            "Infotainment"
+          ],
+          "partIds": [
+            "engine",
+            "battery",
+            "tyres",
+            "brake-pads",
+            "clutch",
+            "ac-compressor",
+            "wiper-blades",
+            "infotainment"
+          ],
+          "specificationIds": [
+            "fuel_type",
+            "transmission",
+            "engine_cc",
+            "seating",
+            "mileage_kmpl",
+            "body_type",
+            "registration_number"
+          ],
+          "specifications": [
+            "Fuel",
+            "Transmission",
+            "Engine capacity",
+            "Seating",
+            "Mileage",
+            "Body type",
+            "Registration number"
+          ],
+          "keySpecifications": [
+            "Fuel",
+            "Transmission",
+            "Engine capacity",
+            "Seating"
+          ],
+          "recurringService": true,
+          "typicalService": "Every 10,000 km or 12 months"
+        },
+        {
+          "id": "motorcycle",
+          "name": "Motorcycle",
+          "aliases": [
+            "bike",
+            "motorbike",
+            "gaadi"
+          ],
+          "image": "/catalog/vehicles/motorcycle.svg",
+          "parts": [
+            "Engine",
+            "Battery",
+            "Tyres",
+            "Chain sprocket",
+            "Brake pads",
+            "Clutch plates"
+          ],
+          "partIds": [
+            "engine",
+            "battery",
+            "tyres",
+            "chain-sprocket",
+            "brake-pads",
+            "clutch-plates"
+          ],
+          "specificationIds": [
+            "engine_cc",
+            "fuel_type",
+            "transmission",
+            "abs",
+            "mileage_kmpl",
+            "registration_number"
+          ],
+          "specifications": [
+            "Engine capacity",
+            "Fuel",
+            "Transmission",
+            "ABS",
+            "Mileage",
+            "Registration number"
+          ],
+          "keySpecifications": [
+            "Engine capacity",
+            "Fuel",
+            "Transmission",
+            "ABS"
+          ],
+          "recurringService": true,
+          "typicalService": "Every 3,000–5,000 km or 3–6 months"
+        },
+        {
+          "id": "scooter",
+          "name": "Scooter",
+          "aliases": [
+            "scooty",
+            "motor scooter"
+          ],
+          "image": "/catalog/vehicles/scooter.svg",
+          "parts": [
+            "Engine",
+            "Battery",
+            "Tyres",
+            "Brake shoes",
+            "CVT belt"
+          ],
+          "partIds": [
+            "engine",
+            "battery",
+            "tyres",
+            "brake-shoes",
+            "cvt-belt"
+          ],
+          "specificationIds": [
+            "engine_cc",
+            "fuel_type",
+            "mileage_kmpl",
+            "registration_number"
+          ],
+          "specifications": [
+            "Engine capacity",
+            "Fuel",
+            "Mileage",
+            "Registration number"
+          ],
+          "keySpecifications": [
+            "Engine capacity",
+            "Fuel",
+            "Mileage",
+            "Registration number"
+          ],
+          "recurringService": true,
+          "typicalService": "Every 3,000–5,000 km or 3–6 months"
+        },
+        {
+          "id": "electric-scooter",
+          "name": "Electric scooter",
+          "aliases": [
+            "EV scooter",
+            "e-scooter"
+          ],
+          "image": "/catalog/vehicles/electric-scooter.svg",
+          "parts": [
+            "Traction battery",
+            "Motor",
+            "Charger",
+            "Controller",
+            "Tyres"
+          ],
+          "partIds": [
+            "traction-battery",
+            "motor",
+            "charger",
+            "controller",
+            "tyres"
+          ],
+          "specificationIds": [
+            "battery_kwh",
+            "range_km",
+            "motor_w",
+            "charging_time_h",
+            "top_speed_kmph",
+            "registration_number"
+          ],
+          "specifications": [
+            "Battery",
+            "Range",
+            "Motor",
+            "Charging time",
+            "Top speed",
+            "Registration number"
+          ],
+          "keySpecifications": [
+            "Battery",
+            "Range",
+            "Motor",
+            "Charging time"
+          ],
+          "recurringService": true,
+          "typicalService": "Every 6 months or per app"
+        },
+        {
+          "id": "bicycle",
+          "name": "Bicycle",
+          "aliases": [
+            "cycle",
+            "saikil"
+          ],
+          "image": "/catalog/vehicles/bicycle.svg",
+          "parts": [
+            "Chain",
+            "Brake pads",
+            "Tyres",
+            "Gears",
+            "Pedals"
+          ],
+          "partIds": [
+            "chain",
+            "brake-pads",
+            "tyres",
+            "gears",
+            "pedals"
+          ],
+          "specificationIds": [
+            "frame_size",
+            "wheel_size_in",
+            "gears",
+            "cycle_type"
+          ],
+          "specifications": [
+            "Frame size",
+            "Wheel size",
+            "Gears",
+            "Cycle type"
+          ],
+          "keySpecifications": [
+            "Frame size",
+            "Wheel size",
+            "Gears",
+            "Cycle type"
+          ],
+          "recurringService": true,
+          "typicalService": "Every 6 months"
+        },
+        {
+          "id": "e-bike",
+          "name": "Electric bicycle",
+          "aliases": [
+            "e-cycle"
+          ],
+          "image": "/catalog/vehicles/e-bike.svg",
+          "parts": [
+            "Battery",
+            "Motor",
+            "Charger",
+            "Chain",
+            "Brakes"
+          ],
+          "partIds": [
+            "battery",
+            "motor",
+            "charger",
+            "chain",
+            "brakes"
+          ],
+          "specificationIds": [
+            "battery_wh",
+            "range_km",
+            "motor_w",
+            "frame_size"
+          ],
+          "specifications": [
+            "Battery",
+            "Range",
+            "Motor",
+            "Frame size"
+          ],
+          "keySpecifications": [
+            "Battery",
+            "Range",
+            "Motor",
+            "Frame size"
+          ],
+          "recurringService": true,
+          "typicalService": "Every 6 months"
+        }
+      ]
+    },
+    {
+      "id": "security-smart",
+      "name": "Security & smart home",
+      "image": "/catalog/security-smart/category.svg",
+      "color": {
+        "background": "#ccfbf1",
+        "ink": "#0f766e"
+      },
+      "products": [
+        {
+          "id": "cctv",
+          "name": "CCTV system",
+          "aliases": [
+            "CCTV",
+            "DVR",
+            "NVR"
+          ],
+          "image": "/catalog/security-smart/cctv.svg",
+          "parts": [
+            "Cameras",
+            "DVR/NVR",
+            "Hard disk",
+            "Power supply",
+            "Cables"
+          ],
+          "partIds": [
+            "cameras",
+            "dvr-nvr",
+            "hard-disk",
+            "power-supply",
+            "cables"
+          ],
+          "specificationIds": [
+            "cameras",
+            "resolution",
+            "night_vision",
+            "storage_tb",
+            "recording_type"
+          ],
+          "specifications": [
+            "Cameras",
+            "Resolution",
+            "Night vision",
+            "Storage",
+            "Recording type"
+          ],
+          "keySpecifications": [
+            "Cameras",
+            "Resolution",
+            "Night vision",
+            "Storage"
+          ],
+          "recurringService": true,
+          "typicalService": "Check every 6 months"
+        },
+        {
+          "id": "video-doorbell",
+          "name": "Video doorbell",
+          "aliases": [
+            "doorbell",
+            "video door phone"
+          ],
+          "image": "/catalog/security-smart/video-doorbell.svg",
+          "parts": [
+            "Camera",
+            "Battery",
+            "Chime",
+            "Indoor screen"
+          ],
+          "partIds": [
+            "camera",
+            "battery",
+            "chime",
+            "indoor-screen"
+          ],
+          "specificationIds": [
+            "resolution",
+            "power_source",
+            "night_vision",
+            "two_way_audio"
+          ],
+          "specifications": [
+            "Resolution",
+            "Power source",
+            "Night vision",
+            "Two way audio"
+          ],
+          "keySpecifications": [
+            "Resolution",
+            "Power source",
+            "Night vision",
+            "Two way audio"
+          ],
+          "recurringService": false,
+          "typicalService": "Battery as needed"
+        },
+        {
+          "id": "smart-lock",
+          "name": "Smart lock",
+          "aliases": [
+            "digital lock",
+            "door lock"
+          ],
+          "image": "/catalog/security-smart/smart-lock.svg",
+          "parts": [
+            "Batteries",
+            "Fingerprint sensor",
+            "Keypad",
+            "Motor"
+          ],
+          "partIds": [
+            "batteries",
+            "fingerprint-sensor",
+            "keypad",
+            "motor"
+          ],
+          "specificationIds": [
+            "unlock_methods",
+            "battery_type",
+            "door_type"
+          ],
+          "specifications": [
+            "Unlock methods",
+            "Battery type",
+            "Door type"
+          ],
+          "keySpecifications": [
+            "Unlock methods",
+            "Battery type",
+            "Door type"
+          ],
+          "recurringService": true,
+          "typicalService": "Batteries every 6–12 months"
+        },
+        {
+          "id": "wifi-camera",
+          "name": "Wi-Fi camera",
+          "aliases": [
+            "home camera",
+            "baby monitor"
+          ],
+          "image": "/catalog/security-smart/wifi-camera.svg",
+          "parts": [
+            "Camera",
+            "Adapter",
+            "Memory card"
+          ],
+          "partIds": [
+            "camera",
+            "adapter",
+            "memory-card"
+          ],
+          "specificationIds": [
+            "resolution",
+            "night_vision",
+            "pan_tilt",
+            "storage"
+          ],
+          "specifications": [
+            "Resolution",
+            "Night vision",
+            "Pan tilt",
+            "Storage"
+          ],
+          "keySpecifications": [
+            "Resolution",
+            "Night vision",
+            "Pan tilt",
+            "Storage"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "intercom",
+          "name": "Intercom",
+          "aliases": [],
+          "image": "/catalog/security-smart/intercom.svg",
+          "parts": [
+            "Handset",
+            "Power supply"
+          ],
+          "partIds": [
+            "handset",
+            "power-supply"
+          ],
+          "specificationIds": [
+            "lines",
+            "video"
+          ],
+          "specifications": [
+            "Lines",
+            "Video"
+          ],
+          "keySpecifications": [
+            "Lines",
+            "Video"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        }
+      ]
+    },
+    {
+      "id": "personal-health",
+      "name": "Personal care & health",
+      "image": "/catalog/personal-health/category.svg",
+      "color": {
+        "background": "#f3e8ff",
+        "ink": "#7e22ce"
+      },
+      "products": [
+        {
+          "id": "hair-dryer",
+          "name": "Hair dryer",
+          "aliases": [
+            "straightener",
+            "styler"
+          ],
+          "image": "/catalog/personal-health/hair-dryer.svg",
+          "parts": [
+            "Heating element",
+            "Motor",
+            "Plates"
+          ],
+          "partIds": [
+            "heating-element",
+            "motor",
+            "plates"
+          ],
+          "specificationIds": [
+            "power_w",
+            "heat_settings",
+            "styler_type"
+          ],
+          "specifications": [
+            "Power",
+            "Heat settings",
+            "Styler type"
+          ],
+          "keySpecifications": [
+            "Power",
+            "Heat settings",
+            "Styler type"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "trimmer",
+          "name": "Trimmer",
+          "aliases": [
+            "shaver",
+            "razor"
+          ],
+          "image": "/catalog/personal-health/trimmer.svg",
+          "parts": [
+            "Battery",
+            "Blades",
+            "Charger"
+          ],
+          "partIds": [
+            "battery",
+            "blades",
+            "charger"
+          ],
+          "specificationIds": [
+            "battery_life_min",
+            "blade_type",
+            "waterproof"
+          ],
+          "specifications": [
+            "Battery life",
+            "Blade type",
+            "Waterproof"
+          ],
+          "keySpecifications": [
+            "Battery life",
+            "Blade type",
+            "Waterproof"
+          ],
+          "recurringService": true,
+          "typicalService": "Blades yearly"
+        },
+        {
+          "id": "electric-toothbrush",
+          "name": "Electric toothbrush",
+          "aliases": [],
+          "image": "/catalog/personal-health/electric-toothbrush.svg",
+          "parts": [
+            "Battery",
+            "Brush heads"
+          ],
+          "partIds": [
+            "battery",
+            "brush-heads"
+          ],
+          "specificationIds": [
+            "battery_life_days",
+            "modes"
+          ],
+          "specifications": [
+            "Battery life",
+            "Modes"
+          ],
+          "keySpecifications": [
+            "Battery life",
+            "Modes"
+          ],
+          "recurringService": true,
+          "typicalService": "Brush head every 3 months"
+        },
+        {
+          "id": "bp-monitor",
+          "name": "Blood pressure monitor",
+          "aliases": [
+            "BP machine"
+          ],
+          "image": "/catalog/personal-health/bp-monitor.svg",
+          "parts": [
+            "Cuff",
+            "Batteries"
+          ],
+          "partIds": [
+            "cuff",
+            "batteries"
+          ],
+          "specificationIds": [
+            "cuff_size",
+            "memory_readings",
+            "power_source"
+          ],
+          "specifications": [
+            "Cuff size",
+            "Memory readings",
+            "Power source"
+          ],
+          "keySpecifications": [
+            "Cuff size",
+            "Memory readings",
+            "Power source"
+          ],
+          "recurringService": true,
+          "typicalService": "Calibration check yearly"
+        },
+        {
+          "id": "weighing-scale",
+          "name": "Weighing scale",
+          "aliases": [],
+          "image": "/catalog/personal-health/weighing-scale.svg",
+          "parts": [
+            "Batteries",
+            "Sensor"
+          ],
+          "partIds": [
+            "batteries",
+            "sensor"
+          ],
+          "specificationIds": [
+            "max_weight_kg",
+            "smart"
+          ],
+          "specifications": [
+            "Max weight",
+            "Smart"
+          ],
+          "keySpecifications": [
+            "Max weight",
+            "Smart"
+          ],
+          "recurringService": false,
+          "typicalService": "Batteries as needed"
+        },
+        {
+          "id": "massager",
+          "name": "Massager",
+          "aliases": [
+            "massage chair"
+          ],
+          "image": "/catalog/personal-health/massager.svg",
+          "parts": [
+            "Motor",
+            "Rollers",
+            "Upholstery"
+          ],
+          "partIds": [
+            "motor",
+            "rollers",
+            "upholstery"
+          ],
+          "specificationIds": [
+            "massager_type",
+            "programs",
+            "power_w"
+          ],
+          "specifications": [
+            "Massager type",
+            "Programs",
+            "Power"
+          ],
+          "keySpecifications": [
+            "Massager type",
+            "Programs",
+            "Power"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        }
+      ]
+    },
+    {
+      "id": "furniture",
+      "name": "Furniture & fixtures",
+      "image": "/catalog/furniture/category.svg",
+      "color": {
+        "background": "#fef3c7",
+        "ink": "#b45309"
+      },
+      "products": [
+        {
+          "id": "mattress",
+          "name": "Mattress",
+          "aliases": [
+            "bed mattress",
+            "gadda"
+          ],
+          "image": "/catalog/furniture/mattress.svg",
+          "parts": [
+            "Mattress core",
+            "Cover"
+          ],
+          "partIds": [
+            "mattress-core",
+            "cover"
+          ],
+          "specificationIds": [
+            "size",
+            "thickness_in",
+            "mattress_type",
+            "firmness"
+          ],
+          "specifications": [
+            "Size",
+            "Thickness",
+            "Mattress type",
+            "Firmness"
+          ],
+          "keySpecifications": [
+            "Size",
+            "Thickness",
+            "Mattress type",
+            "Firmness"
+          ],
+          "recurringService": true,
+          "typicalService": "Rotate every 3 months"
+        },
+        {
+          "id": "sofa",
+          "name": "Sofa",
+          "aliases": [
+            "couch",
+            "sofa set"
+          ],
+          "image": "/catalog/furniture/sofa.svg",
+          "parts": [
+            "Frame",
+            "Cushions",
+            "Upholstery",
+            "Recliner mechanism"
+          ],
+          "partIds": [
+            "frame",
+            "cushions",
+            "upholstery",
+            "recliner-mechanism"
+          ],
+          "specificationIds": [
+            "seating",
+            "material",
+            "recliner"
+          ],
+          "specifications": [
+            "Seating",
+            "Material",
+            "Recliner"
+          ],
+          "keySpecifications": [
+            "Seating",
+            "Material",
+            "Recliner"
+          ],
+          "recurringService": true,
+          "typicalService": "Upholstery cleaning yearly"
+        },
+        {
+          "id": "bed",
+          "name": "Bed",
+          "aliases": [
+            "cot",
+            "double bed"
+          ],
+          "image": "/catalog/furniture/bed.svg",
+          "parts": [
+            "Frame",
+            "Hydraulic lift",
+            "Storage"
+          ],
+          "partIds": [
+            "frame",
+            "hydraulic-lift",
+            "storage"
+          ],
+          "specificationIds": [
+            "size",
+            "material",
+            "storage_type"
+          ],
+          "specifications": [
+            "Size",
+            "Material",
+            "Storage type"
+          ],
+          "keySpecifications": [
+            "Size",
+            "Material",
+            "Storage type"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "wardrobe",
+          "name": "Wardrobe",
+          "aliases": [
+            "almirah",
+            "steel almirah",
+            "cupboard"
+          ],
+          "image": "/catalog/furniture/wardrobe.svg",
+          "parts": [
+            "Hinges",
+            "Locks",
+            "Sliding channel"
+          ],
+          "partIds": [
+            "hinges",
+            "locks",
+            "sliding-channel"
+          ],
+          "specificationIds": [
+            "doors",
+            "material"
+          ],
+          "specifications": [
+            "Doors",
+            "Material"
+          ],
+          "keySpecifications": [
+            "Doors",
+            "Material"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "office-chair",
+          "name": "Office chair",
+          "aliases": [
+            "desk chair",
+            "gaming chair"
+          ],
+          "image": "/catalog/furniture/office-chair.svg",
+          "parts": [
+            "Gas lift",
+            "Wheels",
+            "Mechanism",
+            "Armrests"
+          ],
+          "partIds": [
+            "gas-lift",
+            "wheels",
+            "mechanism",
+            "armrests"
+          ],
+          "specificationIds": [
+            "material",
+            "adjustable_armrests",
+            "max_weight_kg"
+          ],
+          "specifications": [
+            "Material",
+            "Adjustable armrests",
+            "Max weight"
+          ],
+          "keySpecifications": [
+            "Material",
+            "Adjustable armrests",
+            "Max weight"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "modular-kitchen",
+          "name": "Modular kitchen",
+          "aliases": [
+            "kitchen cabinets"
+          ],
+          "image": "/catalog/furniture/modular-kitchen.svg",
+          "parts": [
+            "Hinges",
+            "Drawer channels",
+            "Countertop"
+          ],
+          "partIds": [
+            "hinges",
+            "drawer-channels",
+            "countertop"
+          ],
+          "specificationIds": [
+            "material",
+            "layout"
+          ],
+          "specifications": [
+            "Material",
+            "Layout"
+          ],
+          "keySpecifications": [
+            "Material",
+            "Layout"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        }
+      ]
+    },
+    {
+      "id": "tools-fitness",
+      "name": "Tools, garden & fitness",
+      "image": "/catalog/tools-fitness/category.svg",
+      "color": {
+        "background": "#e0f2fe",
+        "ink": "#0369a1"
+      },
+      "products": [
+        {
+          "id": "drill",
+          "name": "Drill",
+          "aliases": [
+            "drill machine",
+            "power tool",
+            "cordless drill"
+          ],
+          "image": "/catalog/tools-fitness/drill.svg",
+          "parts": [
+            "Motor",
+            "Battery",
+            "Charger",
+            "Chuck"
+          ],
+          "partIds": [
+            "motor",
+            "battery",
+            "charger",
+            "chuck"
+          ],
+          "specificationIds": [
+            "power_w",
+            "voltage_v",
+            "battery_ah",
+            "cordless"
+          ],
+          "specifications": [
+            "Power",
+            "Voltage",
+            "Battery",
+            "Cordless"
+          ],
+          "keySpecifications": [
+            "Power",
+            "Voltage",
+            "Battery",
+            "Cordless"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "pressure-washer",
+          "name": "Pressure washer",
+          "aliases": [
+            "car washer"
+          ],
+          "image": "/catalog/tools-fitness/pressure-washer.svg",
+          "parts": [
+            "Pump",
+            "Motor",
+            "Hose",
+            "Gun"
+          ],
+          "partIds": [
+            "pump",
+            "motor",
+            "hose",
+            "gun"
+          ],
+          "specificationIds": [
+            "pressure_bar",
+            "power_w",
+            "flow_lph"
+          ],
+          "specifications": [
+            "Pressure",
+            "Power",
+            "Flow"
+          ],
+          "keySpecifications": [
+            "Pressure",
+            "Power",
+            "Flow"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        },
+        {
+          "id": "lawn-mower",
+          "name": "Lawn mower",
+          "aliases": [
+            "mower",
+            "lawnmower"
+          ],
+          "image": "/catalog/tools-fitness/lawn-mower.svg",
+          "parts": [
+            "Blade",
+            "Engine or motor",
+            "Battery"
+          ],
+          "partIds": [
+            "blade",
+            "engine-or-motor",
+            "battery"
+          ],
+          "specificationIds": [
+            "cutting_width_cm",
+            "power_source"
+          ],
+          "specifications": [
+            "Cutting width",
+            "Power source"
+          ],
+          "keySpecifications": [
+            "Cutting width",
+            "Power source"
+          ],
+          "recurringService": true,
+          "typicalService": "Blade sharpening yearly"
+        },
+        {
+          "id": "sewing-machine",
+          "name": "Sewing machine",
+          "aliases": [
+            "tailoring machine"
+          ],
+          "image": "/catalog/tools-fitness/sewing-machine.svg",
+          "parts": [
+            "Motor",
+            "Needle",
+            "Bobbin case",
+            "Belt"
+          ],
+          "partIds": [
+            "motor",
+            "needle",
+            "bobbin-case",
+            "belt"
+          ],
+          "specificationIds": [
+            "machine_type",
+            "stitches",
+            "motorised"
+          ],
+          "specifications": [
+            "Machine type",
+            "Stitches",
+            "Motorised"
+          ],
+          "keySpecifications": [
+            "Machine type",
+            "Stitches",
+            "Motorised"
+          ],
+          "recurringService": true,
+          "typicalService": "Oiling monthly; service yearly"
+        },
+        {
+          "id": "treadmill",
+          "name": "Treadmill",
+          "aliases": [],
+          "image": "/catalog/tools-fitness/treadmill.svg",
+          "parts": [
+            "Motor",
+            "Belt",
+            "Console",
+            "Rollers"
+          ],
+          "partIds": [
+            "motor",
+            "belt",
+            "console",
+            "rollers"
+          ],
+          "specificationIds": [
+            "motor_hp",
+            "max_speed_kmph",
+            "max_weight_kg",
+            "incline"
+          ],
+          "specifications": [
+            "Motor",
+            "Max speed",
+            "Max weight",
+            "Incline"
+          ],
+          "keySpecifications": [
+            "Motor",
+            "Max speed",
+            "Max weight",
+            "Incline"
+          ],
+          "recurringService": true,
+          "typicalService": "Belt lubrication every 3 months"
+        },
+        {
+          "id": "exercise-bike",
+          "name": "Exercise bike",
+          "aliases": [
+            "spin bike",
+            "cycle machine"
+          ],
+          "image": "/catalog/tools-fitness/exercise-bike.svg",
+          "parts": [
+            "Flywheel",
+            "Resistance",
+            "Console",
+            "Pedals"
+          ],
+          "partIds": [
+            "flywheel",
+            "resistance",
+            "console",
+            "pedals"
+          ],
+          "specificationIds": [
+            "resistance_type",
+            "flywheel_kg",
+            "max_weight_kg"
+          ],
+          "specifications": [
+            "Resistance type",
+            "Flywheel",
+            "Max weight"
+          ],
+          "keySpecifications": [
+            "Resistance type",
+            "Flywheel",
+            "Max weight"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "name": "Other / Custom",
+      "image": "/catalog/other/category.svg",
+      "color": {
+        "background": "#ecfccb",
+        "ink": "#4d7c0f"
+      },
+      "products": [
+        {
+          "id": "aquarium",
+          "name": "Aquarium",
+          "aliases": [
+            "fish tank"
+          ],
+          "image": "/catalog/other/aquarium.svg",
+          "parts": [
+            "Pump",
+            "Filter",
+            "Heater",
+            "Lights"
+          ],
+          "partIds": [
+            "pump",
+            "filter",
+            "heater",
+            "lights"
+          ],
+          "specificationIds": [
+            "capacity_l"
+          ],
+          "specifications": [
+            "Capacity"
+          ],
+          "keySpecifications": [
+            "Capacity"
+          ],
+          "recurringService": true,
+          "typicalService": "Filter cleaning monthly"
+        },
+        {
+          "id": "telescope",
+          "name": "Telescope",
+          "aliases": [],
+          "image": "/catalog/other/telescope.svg",
+          "parts": [
+            "Eyepiece",
+            "Mount"
+          ],
+          "partIds": [
+            "eyepiece",
+            "mount"
+          ],
+          "specificationIds": [
+            "aperture_mm"
+          ],
+          "specifications": [
+            "Aperture"
+          ],
+          "keySpecifications": [
+            "Aperture"
+          ],
+          "recurringService": false,
+          "typicalService": "As needed"
+        }
+      ]
+    }
+  ]
+}

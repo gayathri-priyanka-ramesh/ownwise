@@ -1,0 +1,33 @@
+services:
+  app:
+    build: .
+    ports:
+      - "${OWNWISE_PORT:-8080}:8080"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/ownwise
+      SPRING_DATASOURCE_USERNAME: ownwise
+      SPRING_DATASOURCE_PASSWORD: ${OWNWISE_DB_PASSWORD:-ownwise-demo}
+      OWNWISE_DELETED_ASSET_RETENTION_DAYS: ${OWNWISE_DELETED_ASSET_RETENTION_DAYS:-90}
+    depends_on:
+      db:
+        condition: service_healthy
+  ai:
+    build: ./ai
+    volumes:
+      - models:/models
+  db:
+    image: postgres:17.9-alpine
+    environment:
+      POSTGRES_DB: ownwise
+      POSTGRES_USER: ownwise
+      POSTGRES_PASSWORD: ${OWNWISE_DB_PASSWORD:-ownwise-demo}
+    volumes:
+      - records:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "ownwise", "-d", "ownwise"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  records:
+  models:
